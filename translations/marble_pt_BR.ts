@@ -4,101 +4,94 @@
 <context>
     <name>CrosshairsConfigWidget</name>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsConfigWidget.ui" line="14"/>
         <source>Configure Crosshairs Plugin</source>
-        <translation type="unfinished">Configurar plugin de retículo</translation>
+        <translation type="vanished">Configurar Plugin de Mira</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsConfigWidget.ui" line="20"/>
         <source>Theme</source>
-        <translation type="unfinished">Tema</translation>
+        <translation type="vanished">Tema</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsConfigWidget.ui" line="43"/>
         <source>Default</source>
-        <translation type="unfinished">Padrão</translation>
+        <translation type="vanished">Padrão</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsConfigWidget.ui" line="52"/>
         <source>Gun 1</source>
-        <translation type="unfinished">Arma 1</translation>
+        <translation type="vanished">Mira 1</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsConfigWidget.ui" line="61"/>
         <source>Gun 2</source>
-        <translation type="unfinished">Arma 2</translation>
+        <translation type="vanished">Mira 1</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsConfigWidget.ui" line="70"/>
         <source>Circled</source>
-        <translation type="unfinished">Círculo</translation>
+        <translation type="vanished">Circulada</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsConfigWidget.ui" line="79"/>
         <source>German</source>
-        <translation type="unfinished">Alemão</translation>
+        <translation type="vanished">Alemã</translation>
     </message>
 </context>
 <context>
     <name>GeoDataCoordinates</name>
     <message>
-        <location filename="src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="477"/>
+        <location filename="../src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="477"/>
         <source>W</source>
         <translation type="unfinished">O</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="477"/>
+        <location filename="../src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="477"/>
         <source>E</source>
         <translation type="unfinished">L</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="681"/>
+        <location filename="../src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="681"/>
         <source>N</source>
         <translation type="unfinished">N</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="681"/>
+        <location filename="../src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="681"/>
         <source>S</source>
         <translation type="unfinished">S</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/LonLatParser.cpp" line="51"/>
+        <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="51"/>
         <source>*</source>
         <comment>North direction terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/LonLatParser.cpp" line="55"/>
+        <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="55"/>
         <source>*</source>
         <comment>East direction terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/LonLatParser.cpp" line="59"/>
+        <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="59"/>
         <source>*</source>
         <comment>South direction terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/LonLatParser.cpp" line="63"/>
+        <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="63"/>
         <source>*</source>
         <comment>West direction terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/LonLatParser.cpp" line="97"/>
+        <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="97"/>
         <source>*</source>
         <comment>Degree symbol terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/LonLatParser.cpp" line="101"/>
+        <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="101"/>
         <source>*</source>
         <comment>Minutes symbol terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/data/LonLatParser.cpp" line="105"/>
+        <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="105"/>
         <source>*</source>
         <comment>Seconds symbol terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
         <translation type="unfinished"></translation>
@@ -107,696 +100,758 @@
 <context>
     <name>GraticuleConfigWidget</name>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="14"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="14"/>
         <source>Coordinate Grid Plugin</source>
-        <translation type="unfinished">Plugin de grade de coordenadas</translation>
+        <translation>Plugin de Grade de Coordenadas</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="20"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="20"/>
         <source>C&amp;olors</source>
-        <translation type="unfinished">C&amp;ores</translation>
+        <translation>C&amp;ores</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="444"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="444"/>
         <source>&amp;Grid:</source>
-        <translation type="unfinished">&amp;Grade:</translation>
+        <translation>&amp;Grade:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="497"/>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1432"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="497"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1432"/>
         <source>Color of the coordinate grid.</source>
-        <translation type="unfinished">Cor da grade de coordenadas.</translation>
+        <translation>Cor da grade de coordenadas.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="922"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="922"/>
         <source>&amp;Tropics:</source>
-        <translation type="unfinished">&amp;Trópicos:</translation>
+        <translation>&amp;Trópicos:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="938"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="938"/>
         <source>Color of the tropical circles.</source>
-        <translation type="unfinished">Cor dos círculos tropicais.</translation>
+        <translation>Cor dos círculos tropicais.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1363"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1363"/>
         <source>&amp;Equator:</source>
-        <translation type="unfinished">&amp;Equador:</translation>
+        <translation>&amp;Equador:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1379"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1379"/>
         <source>Color of the equator.</source>
-        <translation type="unfinished">Cor do equador.</translation>
+        <translation>Cor do equador.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1857"/>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1857"/>
         <source>&amp;Grid Labels:</source>
+        <translation>&amp;Rótulos da Grade:</translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1870"/>
+        <source>Labels</source>
+        <translation>Rótulos</translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1876"/>
+        <source>&amp;Named Labels</source>
+        <translation>&amp;Rótulos Nomeados</translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1886"/>
+        <source>Show Labels for Prime meridian, Equator, Tropics.</source>
+        <translation>Mostrar rótulos para Meridiano principal, Equador e Trópicos.</translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1893"/>
+        <source>&amp;Numerical Labels</source>
+        <translation>&amp;Rótulos Numéricos</translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1903"/>
+        <source>Show numerical Labels.</source>
+        <translation>Exibir rótulos numéricos.</translation>
+    </message>
+</context>
+<context>
+    <name>LabelFloatItemConfigWidget</name>
+    <message>
+        <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="14"/>
+        <source>Help Label Configuration</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1870"/>
-        <source>Labels</source>
-        <translation type="unfinished">Etiquetas</translation>
+        <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="20"/>
+        <source>Label Size</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1876"/>
-        <source>&amp;Named Labels</source>
-        <translation type="unfinished">&amp;Etiquetas nomeadas</translation>
+        <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="26"/>
+        <source>&amp;Size:</source>
+        <translation type="unfinished">&amp;Tamanho:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1886"/>
-        <source>Show Labels for Prime meridian, Equator, Tropics.</source>
-        <translation type="unfinished">Mostrar rótulos para Meridiano principal, Equador e Trópicos.</translation>
+        <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="52"/>
+        <source>x</source>
+        <translation type="unfinished">x</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1893"/>
-        <source>&amp;Numerical Labels</source>
-        <translation type="unfinished">Etiquetas &amp;numéricas</translation>
+        <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="88"/>
+        <source>Font Size</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticuleConfigWidget.ui" line="1903"/>
-        <source>Show numerical Labels.</source>
-        <translation type="unfinished">Mostrar etiquetas numéricas</translation>
+        <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="94"/>
+        <source>&amp;Scale:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="104"/>
+        <source> %</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>MapScaleConfigWidget</name>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleConfigWidget.ui" line="14"/>
         <source>Configure Scale Bar Plugin</source>
-        <translation type="unfinished">Configurar plugin da barra de escala</translation>
+        <translation type="vanished">Configurar Plugin da Barra de Escala</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleConfigWidget.ui" line="20"/>
         <source>Minimize</source>
-        <translation type="unfinished">Minimizar</translation>
+        <translation type="vanished">Minimizar</translation>
     </message>
 </context>
 <context>
     <name>Marble</name>
     <message>
-        <location filename="src/lib/marble/MarbleGlobal.h" line="260"/>
+        <location filename="../src/lib/marble/MarbleGlobal.h" line="260"/>
         <source>not available</source>
-        <translation type="unfinished">não disponível</translation>
+        <translation>não disponível</translation>
     </message>
 </context>
 <context>
     <name>Marble::AbstractFloatItem</name>
     <message>
-        <location filename="src/lib/marble/AbstractFloatItem.cpp" line="234"/>
+        <location filename="../src/lib/marble/AbstractFloatItem.cpp" line="240"/>
         <source>&amp;Lock</source>
-        <translation type="unfinished">B&amp;loquear</translation>
+        <translation>B&amp;loquear</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/AbstractFloatItem.cpp" line="241"/>
+        <location filename="../src/lib/marble/AbstractFloatItem.cpp" line="247"/>
         <source>&amp;Hide</source>
-        <translation type="unfinished">&amp;Ocultar</translation>
+        <translation>&amp;Ocultar</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/AbstractFloatItem.cpp" line="250"/>
+        <location filename="../src/lib/marble/AbstractFloatItem.cpp" line="256"/>
         <source>&amp;Configure...</source>
-        <translation type="unfinished">&amp;Configurar...</translation>
+        <translation>&amp;Configurar...</translation>
     </message>
 </context>
 <context>
     <name>Marble::AtmospherePlugin</name>
     <message>
-        <location filename="src/plugins/render/atmosphere/AtmospherePlugin.cpp" line="64"/>
+        <location filename="../src/plugins/render/atmosphere/AtmospherePlugin.cpp" line="64"/>
         <source>Atmosphere</source>
-        <translation type="unfinished">Atmosfera</translation>
+        <translation>Atmosfera</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/atmosphere/AtmospherePlugin.cpp" line="69"/>
+        <location filename="../src/plugins/render/atmosphere/AtmospherePlugin.cpp" line="69"/>
         <source>&amp;Atmosphere</source>
-        <translation type="unfinished">&amp;Atmosfera</translation>
+        <translation>&amp;Atmosfera</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/atmosphere/AtmospherePlugin.cpp" line="84"/>
+        <location filename="../src/plugins/render/atmosphere/AtmospherePlugin.cpp" line="84"/>
         <source>Shows the atmosphere around the earth.</source>
-        <translation type="unfinished">Mostra a atmosfera ao redor da Terra.</translation>
+        <translation>Mostra a atmosfera ao redor da terra.</translation>
     </message>
 </context>
 <context>
     <name>Marble::CachePlugin</name>
     <message>
-        <location filename="src/plugins/runner/cache/CachePlugin.cpp" line="22"/>
+        <location filename="../src/plugins/runner/cache/CachePlugin.cpp" line="22"/>
         <source>Cache File Parser</source>
-        <translation type="unfinished">Processador do arquivo de cache</translation>
+        <translation>Analisador de Arquivos de Cache</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/cache/CachePlugin.cpp" line="37"/>
+        <location filename="../src/plugins/runner/cache/CachePlugin.cpp" line="37"/>
         <source>Create GeoDataDocument from Cache Files</source>
-        <translation type="unfinished">Criar um GeoDataDocument dos arquivo do cache</translation>
+        <translation>Criar GeoDataDocument a partir de Arquivos de Cache</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/cache/CachePlugin.cpp" line="53"/>
+        <location filename="../src/plugins/runner/cache/CachePlugin.cpp" line="53"/>
         <source>Marble Cache Files</source>
-        <translation type="unfinished">Arquivos de cache do Marble</translation>
+        <translation>Arquivos de Cache do Marble</translation>
     </message>
 </context>
 <context>
     <name>Marble::CompassFloatItem</name>
     <message>
-        <location filename="src/plugins/render/compass/CompassFloatItem.cpp" line="55"/>
+        <location filename="../src/plugins/render/compass/CompassFloatItem.cpp" line="52"/>
         <source>Compass</source>
-        <translation type="unfinished">Bússola</translation>
+        <translation>Bússola</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/compass/CompassFloatItem.cpp" line="60"/>
+        <location filename="../src/plugins/render/compass/CompassFloatItem.cpp" line="57"/>
         <source>&amp;Compass</source>
-        <translation type="unfinished">Bússo&amp;la</translation>
+        <translation>Bússo&amp;la</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/compass/CompassFloatItem.cpp" line="75"/>
+        <location filename="../src/plugins/render/compass/CompassFloatItem.cpp" line="72"/>
         <source>This is a float item that provides a compass.</source>
-        <translation type="unfinished">Este é um item flutuante que fornece uma bússola.</translation>
+        <translation>Este é um item flutuante que fornece uma bússola.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/compass/CompassFloatItem.cpp" line="137"/>
+        <location filename="../src/plugins/render/compass/CompassFloatItem.cpp" line="134"/>
         <source>N</source>
-        <translation type="unfinished">N</translation>
+        <translation>N</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/compass/CompassFloatItem.cpp" line="139"/>
+        <location filename="../src/plugins/render/compass/CompassFloatItem.cpp" line="136"/>
         <source>S</source>
-        <translation type="unfinished">S</translation>
+        <translation>S</translation>
     </message>
 </context>
 <context>
     <name>Marble::CrosshairsPlugin</name>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsPlugin.cpp" line="76"/>
         <source>Crosshairs</source>
-        <translation type="unfinished">Mira</translation>
+        <translation type="vanished">Mira</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsPlugin.cpp" line="81"/>
         <source>Cross&amp;hairs</source>
-        <translation type="unfinished">&amp;Mira</translation>
+        <translation type="vanished">&amp;Mira</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/crosshairs/CrosshairsPlugin.cpp" line="96"/>
         <source>A plugin that shows crosshairs.</source>
-        <translation type="unfinished">Um plugin que exibe um retículo.</translation>
+        <translation type="vanished">Um plugin que exibe uma mira.</translation>
     </message>
 </context>
 <context>
     <name>Marble::FITemplateFloatItem</name>
     <message>
-        <location filename="src/plugins/templates/floatitem/FITemplateFloatItem.cpp" line="50"/>
+        <location filename="../src/plugins/templates/floatitem/FITemplateFloatItem.cpp" line="50"/>
         <source>FITemplate</source>
-        <translation type="unfinished">FITemplate</translation>
+        <translation>FITemplate</translation>
     </message>
     <message>
-        <location filename="src/plugins/templates/floatitem/FITemplateFloatItem.cpp" line="55"/>
+        <location filename="../src/plugins/templates/floatitem/FITemplateFloatItem.cpp" line="55"/>
         <source>Float Item &amp;Template</source>
-        <translation type="unfinished">&amp;Modelo de item flutuante</translation>
+        <translation>&amp;Modelo de Item Flutuante</translation>
     </message>
     <message>
-        <location filename="src/plugins/templates/floatitem/FITemplateFloatItem.cpp" line="65"/>
+        <location filename="../src/plugins/templates/floatitem/FITemplateFloatItem.cpp" line="65"/>
         <source>This is a template class for float items.</source>
-        <translation type="unfinished">Este é um modelo de classe para itens flutuantes.</translation>
+        <translation>Esta é uma classe de modelo para itens flutuantes.</translation>
     </message>
 </context>
 <context>
     <name>Marble::GeoDataTreeModel</name>
     <message>
-        <location filename="src/lib/marble/GeoDataTreeModel.cpp" line="239"/>
+        <location filename="../src/lib/marble/GeoDataTreeModel.cpp" line="239"/>
         <source>Name</source>
-        <translation type="unfinished">Nome</translation>
+        <translation>Nome</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/GeoDataTreeModel.cpp" line="242"/>
+        <location filename="../src/lib/marble/GeoDataTreeModel.cpp" line="242"/>
         <source>Type</source>
-        <translation type="unfinished">Tipo</translation>
+        <translation>Tipo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/GeoDataTreeModel.cpp" line="245"/>
+        <location filename="../src/lib/marble/GeoDataTreeModel.cpp" line="245"/>
         <source>Popularity</source>
-        <translation type="unfinished">Popularidade</translation>
+        <translation>Popularidade</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/GeoDataTreeModel.cpp" line="248"/>
+        <location filename="../src/lib/marble/GeoDataTreeModel.cpp" line="248"/>
         <source>PopIndex</source>
         <comment>Popularity index</comment>
-        <translation type="unfinished">Índice de popularidade</translation>
+        <translation>Índice de popularidade</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/GeoDataTreeModel.cpp" line="317"/>
+        <location filename="../src/lib/marble/GeoDataTreeModel.cpp" line="317"/>
         <source>Playlist</source>
-        <translation type="unfinished">Lista de reprodução</translation>
+        <translation>Lista de reprodução</translation>
     </message>
 </context>
 <context>
     <name>Marble::GraticulePlugin</name>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="76"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="74"/>
         <source>Coordinate Grid</source>
-        <translation type="unfinished">Grade de coordenadas</translation>
+        <translation>Grade de coordenadas</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="81"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="79"/>
         <source>Coordinate &amp;Grid</source>
-        <translation type="unfinished">&amp;Grade de coordenadas</translation>
+        <translation>&amp;Grade de coordenadas</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="96"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="94"/>
         <source>A plugin that shows a coordinate grid.</source>
-        <translation type="unfinished">Um plugin que exibe uma grade de coordenadas.</translation>
+        <translation>Um plugin que exibe uma grade de coordenadas.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="222"/>
-        <source>Please choose the color for the coordinate grid.</source>
-        <translation type="unfinished">Escolha a cor para a grade de coordenadas.</translation>
-    </message>
-    <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="234"/>
-        <source>Please choose the color for the coordinate grid labels.</source>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="134"/>
+        <source>%1 - Coordinate Grid Configuration</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="246"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="211"/>
+        <source>Please choose the color for the coordinate grid.</source>
+        <translation>Por favor, escolha a cor da grade de coordenadas.</translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="219"/>
+        <source>Please choose the color for the coordinate grid labels.</source>
+        <translation>Por favor, escolha a cor dos rótulos da grade de coordenadas.</translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="227"/>
         <source>Please choose the color for the tropic circles.</source>
-        <translation type="unfinished">Escolha a cor para os círculos dos trópicos.</translation>
+        <translation>Por favor, escolha a cor dos círculos tropicais.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="258"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="235"/>
         <source>Please choose the color for the equator.</source>
-        <translation type="unfinished">Escolha a cor para o equador.</translation>
+        <translation>Por favor, escolha a cor do equador.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="335"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="308"/>
         <source>Equator</source>
-        <translation type="unfinished">Equador</translation>
+        <translation>Equador</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="341"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="314"/>
         <source>Prime Meridian</source>
-        <translation type="unfinished">Meridiano de Greenwich</translation>
+        <translation>Meridiano Principal</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="342"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="315"/>
         <source>Antimeridian</source>
-        <translation type="unfinished">Antimeridiano</translation>
+        <translation>Antimeridiano</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="385"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="358"/>
         <source>Tropic of Cancer</source>
-        <translation type="unfinished">Trópico de Câncer</translation>
+        <translation>Trópico de Câncer</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="386"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="359"/>
         <source>Tropic of Capricorn</source>
-        <translation type="unfinished">Trópico de Capricórnio</translation>
+        <translation>Trópico de Capricórnio</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="389"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="362"/>
         <source>Arctic Circle</source>
-        <translation type="unfinished">Círculo Ártico</translation>
+        <translation>Círculo Polar Ártico</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/graticule/GraticulePlugin.cpp" line="390"/>
+        <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="363"/>
         <source>Antarctic Circle</source>
-        <translation type="unfinished">Círculo Antártico</translation>
+        <translation>Círculo Polar Antártico</translation>
     </message>
 </context>
 <context>
     <name>Marble::KmlPlugin</name>
     <message>
-        <location filename="src/plugins/runner/kml/KmlPlugin.cpp" line="23"/>
+        <location filename="../src/plugins/runner/kml/KmlPlugin.cpp" line="23"/>
         <source>KML File Parser</source>
-        <translation type="unfinished">Processador de arquivos KML</translation>
+        <translation>Analisador de Arquivos KML</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/kml/KmlPlugin.cpp" line="38"/>
+        <location filename="../src/plugins/runner/kml/KmlPlugin.cpp" line="38"/>
         <source>Create GeoDataDocument from KML and KMZ Files</source>
-        <translation type="unfinished">Criar um GeoDataDocument de arquivos KML e KMZ</translation>
+        <translation>Criar GeoDataDocument a partir de Arquivos KML e KMZ</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/kml/KmlPlugin.cpp" line="55"/>
+        <location filename="../src/plugins/runner/kml/KmlPlugin.cpp" line="55"/>
         <source>Google Earth KML</source>
-        <translation type="unfinished">KML do Google Earth</translation>
+        <translation>Google Earth KML</translation>
+    </message>
+</context>
+<context>
+    <name>Marble::LabelFloatItem</name>
+    <message>
+        <location filename="../src/plugins/render/label/LabelFloatItem.cpp" line="74"/>
+        <source>Label</source>
+        <translation type="unfinished">Rótulo</translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/label/LabelFloatItem.cpp" line="79"/>
+        <source>&amp;Label</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/label/LabelFloatItem.cpp" line="94"/>
+        <source>This is a float item that provides a label showing HTML text.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/label/LabelFloatItem.cpp" line="122"/>
+        <source>%1 - Help Label Configuration</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>Marble::License</name>
     <message>
-        <location filename="src/plugins/render/license/License.cpp" line="101"/>
         <source>License</source>
-        <translation type="unfinished">Licença</translation>
+        <translation type="vanished">Licença</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/license/License.cpp" line="106"/>
         <source>&amp;License</source>
-        <translation type="unfinished">&amp;Licença</translation>
+        <translation type="vanished">&amp;Licença</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/license/License.cpp" line="121"/>
         <source>This is a float item that provides copyright information.</source>
-        <translation type="unfinished">Este é um item flutuante que fornece informações sobre direitos autorais.</translation>
+        <translation type="vanished">Este é um item flutuante que fornece informações sobre direitos autorais.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/license/License.cpp" line="248"/>
         <source>&amp;Full License</source>
-        <translation type="unfinished">L&amp;icença completa</translation>
+        <translation type="vanished">L&amp;icença completa</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/license/License.cpp" line="253"/>
         <source>&amp;Show Details</source>
-        <translation type="unfinished">Mo&amp;strar detalhes</translation>
+        <translation type="vanished">Mo&amp;strar detalhes</translation>
     </message>
 </context>
 <context>
     <name>Marble::LogfilePlugin</name>
     <message>
-        <location filename="src/plugins/runner/log/LogPlugin.cpp" line="22"/>
+        <location filename="../src/plugins/runner/log/LogPlugin.cpp" line="22"/>
         <source>TangoGPS Log File Parser</source>
-        <translation type="unfinished">Processador de arquivos de log TangoGPS</translation>
+        <translation>Processador de arquivos de log TangoGPS</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/log/LogPlugin.cpp" line="37"/>
+        <location filename="../src/plugins/runner/log/LogPlugin.cpp" line="37"/>
         <source>Allows loading of TangoGPS log files.</source>
-        <translation type="unfinished">Permite carregar arquivos de log TangoGPS.</translation>
+        <translation>Permite carregar arquivos de log TangoGPS.</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/log/LogPlugin.cpp" line="53"/>
+        <location filename="../src/plugins/runner/log/LogPlugin.cpp" line="53"/>
         <source>TangoGPS Log Files</source>
-        <translation type="unfinished">Arquivo de registro TangoGPS</translation>
+        <translation>Arquivo de registro TangoGPS</translation>
     </message>
 </context>
 <context>
     <name>Marble::MapScaleFloatItem</name>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="58"/>
         <source>Minimize</source>
-        <translation type="unfinished">Minimizar</translation>
+        <translation type="vanished">Minimizar</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="75"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="43"/>
+        <source>&amp;Minimize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="60"/>
         <source>Scale Bar</source>
-        <translation type="unfinished">Barra de escalas</translation>
+        <translation>Barra de escalas</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="80"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="65"/>
         <source>&amp;Scale Bar</source>
-        <translation type="unfinished">&amp;Barra de escalas</translation>
+        <translation>&amp;Barra de escalas</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="95"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="80"/>
         <source>This is a float item that provides a map scale.</source>
-        <translation type="unfinished">Este é um item flutuante que fornece uma escala do mapa.</translation>
+        <translation>Este é um item flutuante que fornece uma escala do mapa.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="106"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="91"/>
         <source>Original Developer</source>
-        <translation type="unfinished">Desenvolvedor original</translation>
+        <translation>Desenvolvedor original</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="244"/>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="250"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="231"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="237"/>
         <source>km</source>
-        <translation type="unfinished">km</translation>
+        <translation>km</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="255"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="242"/>
         <source>m</source>
-        <translation type="unfinished">m</translation>
+        <translation>m</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="260"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="247"/>
         <source>mi</source>
-        <translation type="unfinished">mi</translation>
+        <translation>mi</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="273"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="260"/>
         <source>nm</source>
-        <translation type="unfinished">nm</translation>
+        <translation>nm</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="393"/>
+        <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="357"/>
         <source>&amp;Configure...</source>
-        <translation type="unfinished">&amp;Configurar...</translation>
+        <translation>&amp;Configurar...</translation>
     </message>
 </context>
 <context>
     <name>Marble::MarbleAboutDialog</name>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="396"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="396"/>
         <source>Using Marble Library version %1 for Little Navmap</source>
-        <translation type="unfinished"></translation>
+        <translation>Usando a biblioteca Marble versão %1 para Little Navmap</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="407"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="407"/>
         <source>&lt;br /&gt;(c) 2007-%1 by the authors of Marble Virtual Globe&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;http://edu.kde.org/marble&quot;&gt;http://edu.kde.org/marble&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;br /&gt;(c) 2007-%1 pelos autores do Marble Virtual Globe&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;[http://edu.kde.org/marble](http://edu.kde.org/marble)&quot;&gt;[http://edu.kde.org/marble](http://edu.kde.org/marble)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
     <name>Marble::NavigationFloatItem</name>
     <message>
-        <location filename="src/plugins/render/navigation/NavigationFloatItem.cpp" line="70"/>
+        <location filename="../src/plugins/render/navigation/NavigationFloatItem.cpp" line="69"/>
         <source>Navigation</source>
-        <translation type="unfinished">Navegação</translation>
+        <translation>Navegação</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/navigation/NavigationFloatItem.cpp" line="75"/>
+        <location filename="../src/plugins/render/navigation/NavigationFloatItem.cpp" line="74"/>
         <source>&amp;Navigation</source>
-        <translation type="unfinished">&amp;Navegação</translation>
+        <translation>&amp;Navegação</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/navigation/NavigationFloatItem.cpp" line="90"/>
+        <location filename="../src/plugins/render/navigation/NavigationFloatItem.cpp" line="89"/>
         <source>A mouse control to zoom and move the map</source>
-        <translation type="unfinished">Um controle de mouse para ampliar e mover o mapa</translation>
+        <translation>Um controle de mouse para ampliar e mover o mapa</translation>
     </message>
 </context>
 <context>
     <name>Marble::OpenCachingItem</name>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingItem.cpp" line="192"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingItem.cpp" line="192"/>
         <source>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Cache name&lt;/td&gt;</source>
-        <translation type="unfinished">&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Nome do cache&lt;/td&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Nome do cache&lt;/td&gt;</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingItem.cpp" line="194"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingItem.cpp" line="194"/>
         <source>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;User name&lt;/td&gt;&lt;td&gt;</source>
-        <translation type="unfinished">&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Nome do usuário&lt;/td&gt;&lt;td&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Nome do usuário&lt;/td&gt;&lt;td&gt;</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingItem.cpp" line="197"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingItem.cpp" line="197"/>
         <source>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Date hidden&lt;/td&gt;&lt;td&gt;</source>
-        <translation type="unfinished">&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Data de ocultação&lt;/td&gt;&lt;td&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Data de ocultação&lt;/td&gt;&lt;td&gt;</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingItem.cpp" line="199"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingItem.cpp" line="199"/>
         <source>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Difficulty&lt;/td&gt;&lt;td&gt;</source>
-        <translation type="unfinished">&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Dificuldade&lt;/td&gt;&lt;td&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Dificuldade&lt;/td&gt;&lt;td&gt;</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingItem.cpp" line="200"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingItem.cpp" line="200"/>
         <source>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Size&lt;/td&gt;&lt;td&gt;</source>
-        <translation type="unfinished">&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Tamanho&lt;/td&gt;&lt;td&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td align=&quot;right&quot;&gt;Tamanho&lt;/td&gt;&lt;td&gt;</translation>
     </message>
 </context>
 <context>
     <name>Marble::OpenCachingPlugin</name>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingPlugin.cpp" line="27"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingPlugin.cpp" line="27"/>
         <source>Cache positions by opencaching.de.</source>
-        <translation type="unfinished">Posições das caches do opencaching.de.</translation>
+        <translation>Posições de cache por opencaching.de.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingPlugin.cpp" line="51"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingPlugin.cpp" line="51"/>
         <source>OpenCaching</source>
-        <translation type="unfinished">OpenCaching</translation>
+        <translation>OpenCaching</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingPlugin.cpp" line="56"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingPlugin.cpp" line="56"/>
         <source>&amp;OpenCaching</source>
-        <translation type="unfinished">&amp;OpenCaching</translation>
+        <translation>&amp;OpenCaching</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingPlugin.cpp" line="61"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingPlugin.cpp" line="61"/>
         <source>Shows caches from OpenCaching.de on the screen.</source>
-        <translation type="unfinished">Mostra os caches do OpenCaching.de na tela.</translation>
+        <translation>Exibe caches do OpenCaching.de na tela.</translation>
     </message>
 </context>
 <context>
     <name>Marble::OverviewMap</name>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMap.cpp" line="79"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMap.cpp" line="73"/>
         <source>Overview Map</source>
-        <translation type="unfinished">Visão geral do mapa</translation>
+        <translation>Mapa de Visão Geral</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMap.cpp" line="84"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMap.cpp" line="78"/>
         <source>&amp;Overview Map</source>
-        <translation type="unfinished">&amp;Visão geral do mapa</translation>
+        <translation>&amp;Mapa de Visão Geral</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMap.cpp" line="99"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMap.cpp" line="93"/>
         <source>This is a float item that provides an overview map.</source>
-        <translation type="unfinished">Este é um item flutuante que fornece uma visão geral do mapa.</translation>
+        <translation>Este é um item flutuante que fornece um mapa de visão geral.</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMap.cpp" line="422"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMap.cpp" line="120"/>
+        <source>%1 - Overview Map Configuration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/overviewmap/OverviewMap.cpp" line="373"/>
         <source>Please choose the color for the position indicator</source>
-        <translation type="unfinished">Escolha a cor para o indicador de posição</translation>
+        <translation>Por favor, escolha a cor do indicador de posição</translation>
     </message>
 </context>
 <context>
     <name>Marble::PluginAboutDialog</name>
     <message>
-        <location filename="src/lib/marble/PluginAboutDialog.cpp" line="60"/>
+        <location filename="../src/lib/marble/PluginAboutDialog.cpp" line="60"/>
         <source>About %1</source>
-        <translation type="unfinished">Sobre o %1</translation>
+        <translation>Sobre %1</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PluginAboutDialog.cpp" line="65"/>
+        <location filename="../src/lib/marble/PluginAboutDialog.cpp" line="65"/>
         <source>Version %1</source>
-        <translation type="unfinished">Versão %1</translation>
+        <translation>Versão %1</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PluginAboutDialog.cpp" line="107"/>
+        <location filename="../src/lib/marble/PluginAboutDialog.cpp" line="107"/>
         <source>Data</source>
-        <translation type="unfinished">Dados</translation>
+        <translation>Dados</translation>
     </message>
 </context>
 <context>
     <name>Marble::PluginItemDelegate</name>
     <message>
-        <location filename="src/lib/marble/PluginItemDelegate.cpp" line="373"/>
+        <location filename="../src/lib/marble/PluginItemDelegate.cpp" line="373"/>
         <source>About</source>
-        <translation type="unfinished">Sobre</translation>
+        <translation>Sobre</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PluginItemDelegate.cpp" line="392"/>
+        <location filename="../src/lib/marble/PluginItemDelegate.cpp" line="392"/>
         <source>Configure</source>
-        <translation type="unfinished">Configurar</translation>
+        <translation>Configurar</translation>
     </message>
 </context>
 <context>
     <name>Marble::Pn2Plugin</name>
     <message>
-        <location filename="src/plugins/runner/pn2/Pn2Plugin.cpp" line="22"/>
+        <location filename="../src/plugins/runner/pn2/Pn2Plugin.cpp" line="22"/>
         <source>Pn2 File Parser</source>
-        <translation type="unfinished">Processador de arquivos PN2</translation>
+        <translation>Analisador de Arquivos Pn2</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/pn2/Pn2Plugin.cpp" line="37"/>
+        <location filename="../src/plugins/runner/pn2/Pn2Plugin.cpp" line="37"/>
         <source>Create GeoDataDocument from Pn2 Files</source>
-        <translation type="unfinished">Criar GeoDataDocument a partir de arquivos PN2</translation>
+        <translation>Criar GeoDataDocument a partir de Arquivos Pn2</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/pn2/Pn2Plugin.cpp" line="53"/>
+        <location filename="../src/plugins/runner/pn2/Pn2Plugin.cpp" line="53"/>
         <source>Compressed Pnt</source>
-        <translation type="unfinished">PNT compactado</translation>
+        <translation>Pnt Compactado</translation>
     </message>
 </context>
 <context>
     <name>Marble::PntPlugin</name>
     <message>
-        <location filename="src/plugins/runner/pnt/PntPlugin.cpp" line="22"/>
+        <location filename="../src/plugins/runner/pnt/PntPlugin.cpp" line="22"/>
         <source>Pnt File Parser</source>
-        <translation type="unfinished">Processador de arquivos PNT</translation>
+        <translation>Analisador de Arquivos Pnt</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/pnt/PntPlugin.cpp" line="37"/>
+        <location filename="../src/plugins/runner/pnt/PntPlugin.cpp" line="37"/>
         <source>Create GeoDataDocument from Pnt Files</source>
-        <translation type="unfinished">Criar GeoDataDocument a partir de arquivos PNT</translation>
+        <translation>Criar GeoDataDocument a partir de Arquivos Pnt</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/pnt/PntPlugin.cpp" line="53"/>
+        <location filename="../src/plugins/runner/pnt/PntPlugin.cpp" line="53"/>
         <source>Micro World Database II</source>
-        <translation type="unfinished">Micro World Database II</translation>
+        <translation>Micro World Database II</translation>
     </message>
 </context>
 <context>
     <name>Marble::ProgressFloatItem</name>
     <message>
-        <location filename="src/plugins/render/progress/ProgressFloatItem.cpp" line="87"/>
         <source>Download Progress Indicator</source>
-        <translation type="unfinished">Indicador de progresso do download</translation>
+        <translation type="vanished">Indicador de Progresso de Download</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/progress/ProgressFloatItem.cpp" line="92"/>
         <source>&amp;Download Progress</source>
-        <translation type="unfinished">Progresso do &amp;download</translation>
+        <translation type="vanished">&amp;Progresso de Download</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/progress/ProgressFloatItem.cpp" line="107"/>
         <source>Shows a pie chart download progress indicator</source>
-        <translation type="unfinished">Mostra um indicador de progresso de download como um gráfico de setores</translation>
+        <translation type="vanished">Exibe um indicador de progresso de download em gráfico de pizza</translation>
     </message>
 </context>
 <context>
     <name>Marble::RemoveItemEditWidget</name>
     <message>
-        <location filename="src/lib/marble/RemoveItemEditWidget.cpp" line="39"/>
+        <location filename="../src/lib/marble/RemoveItemEditWidget.cpp" line="39"/>
         <source>Choose item:</source>
-        <translation type="unfinished">Escolha o item:</translation>
+        <translation>Escolha o item:</translation>
     </message>
 </context>
 <context>
     <name>Marble::ShpPlugin</name>
     <message>
-        <location filename="src/plugins/runner/shp/ShpPlugin.cpp" line="22"/>
+        <location filename="../src/plugins/runner/shp/ShpPlugin.cpp" line="22"/>
         <source>Shp File Parser</source>
-        <translation type="unfinished">Processador de arquivos SHP</translation>
+        <translation>Analisador de Arquivos Shp</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/shp/ShpPlugin.cpp" line="37"/>
+        <location filename="../src/plugins/runner/shp/ShpPlugin.cpp" line="37"/>
         <source>Create GeoDataDocument from Shp Files</source>
-        <translation type="unfinished">Criar GeoDataDocument a partir de arquivos SHP</translation>
+        <translation>Criar GeoDataDocument a partir de Arquivos Shp</translation>
     </message>
     <message>
-        <location filename="src/plugins/runner/shp/ShpPlugin.cpp" line="53"/>
+        <location filename="../src/plugins/runner/shp/ShpPlugin.cpp" line="53"/>
         <source>Shapefile Map Files</source>
-        <translation type="unfinished">Arquivos de mapa Shapefile</translation>
+        <translation>Arquivos de Mapa Shapefile</translation>
     </message>
 </context>
 <context>
     <name>Marble::WaitEditWidget</name>
     <message>
-        <location filename="src/lib/marble/WaitEditWidget.cpp" line="40"/>
+        <location filename="../src/lib/marble/WaitEditWidget.cpp" line="40"/>
         <source>Wait duration:</source>
-        <translation type="unfinished">Duração da espera:</translation>
+        <translation>Duração da espera:</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/WaitEditWidget.cpp" line="45"/>
+        <location filename="../src/lib/marble/WaitEditWidget.cpp" line="45"/>
         <source> s</source>
         <comment>seconds</comment>
-        <translation type="unfinished"> s</translation>
+        <translation> s</translation>
     </message>
 </context>
 <context>
     <name>MarbleAboutDialog</name>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="14"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="14"/>
         <source>About Marble</source>
-        <translation type="unfinished">Sobre o Marble</translation>
+        <translation>Sobre o Marble</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="49"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="49"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Marble Virtual Globe&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Marble - Globo Virtual&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Marble Virtual Globe&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="59"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="59"/>
         <source>Version Unknown</source>
-        <translation type="unfinished">Versão desconhecida</translation>
+        <translation>Versão Desconhecida</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="86"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="86"/>
         <source>&amp;About</source>
-        <translation type="unfinished">&amp;Sobre</translation>
+        <translation>&amp;Sobre</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="98"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="98"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -805,45 +860,52 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;(c) 2007, The Marble Project&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:9pt; font-style:italic;&quot;&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;http://edu.kde.org/marble&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:9pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;(c) 2007, The Marble Project&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:9pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;http://edu.kde.org/marble&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="116"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="116"/>
         <source>A&amp;uthors</source>
-        <translation type="unfinished">A&amp;utores</translation>
+        <translation>A&amp;utores</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="128"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="155"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="128"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="155"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:9pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:9pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="143"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="143"/>
         <source>&amp;Data</source>
-        <translation type="unfinished">&amp;Dados</translation>
+        <translation>&amp;Dados</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="170"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="170"/>
         <source>&amp;License Agreement</source>
-        <translation type="unfinished">&amp;Contrato de licença</translation>
+        <translation>&amp;Contrato de Licença</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.ui" line="182"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.ui" line="182"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -853,118 +915,118 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>MarbleNavigator</name>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="62"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="62"/>
         <source>Up</source>
-        <translation type="unfinished">Para cima</translation>
+        <translation>Cima</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="65"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="65"/>
         <source>Tilts the globe&apos;s axis towards the user.</source>
-        <translation type="unfinished">Inclina o eixo do globo em direção ao usuário.</translation>
+        <translation>Inclina o eixo do globo em direção ao usuário.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="68"/>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="84"/>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="103"/>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="122"/>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="141"/>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="157"/>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="215"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="68"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="84"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="103"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="122"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="141"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="157"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="215"/>
         <source>...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="78"/>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="90"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="78"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="90"/>
         <source>Left</source>
-        <translation type="unfinished">Esquerda</translation>
+        <translation>Esquerda</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="81"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="81"/>
         <source>Rotates the globe counterclockwise around its axis.</source>
-        <translation type="unfinished">Gira o globo no sentido anti-horário em torno de seu eixo.</translation>
+        <translation>Gira o globo no sentido anti-horário em torno de seu eixo.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="97"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="97"/>
         <source>Reset View</source>
-        <translation type="unfinished">Reiniciar visualização</translation>
+        <translation>Redefinir Visualização</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="100"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="100"/>
         <source>Click this button to restore the original zoom level and view angle.</source>
-        <translation type="unfinished">Clique neste botão para restaurar o zoom e ângulo de visão originais.</translation>
+        <translation>Clique neste botão para restaurar o nível de zoom e o ângulo de visão originais.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="109"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="109"/>
         <source>Home</source>
-        <translation type="unfinished">Residência</translation>
+        <translation>Início</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="116"/>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="128"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="116"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="128"/>
         <source>Right</source>
-        <translation type="unfinished">Direita</translation>
+        <translation>Direita</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="119"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="119"/>
         <source>Rotates the globe clockwise around its axis.</source>
-        <translation type="unfinished">Gira o globo no sentido horário em torno de seu eixo.</translation>
+        <translation>Gira o globo no sentido horário em torno do seu eixo.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="135"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="135"/>
         <source>Down</source>
-        <translation type="unfinished">Para baixo</translation>
+        <translation>Baixo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="138"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="138"/>
         <source>Tilts the globe&apos;s axis away from the user.</source>
-        <translation type="unfinished">Inclina o eixo do globo para longe do usuário.</translation>
+        <translation>Inclina o eixo do globo para longe do usuário.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="151"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="151"/>
         <source>Zoom In</source>
-        <translation type="unfinished">Ampliar</translation>
+        <translation>Ampliar</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="154"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="154"/>
         <source>Zoom in by pressing this button to see more detail.</source>
-        <translation type="unfinished">Aumenta o zoom pressionando este botão para ver mais detalhes.</translation>
+        <translation>Pressione este botão para ampliar e ver mais detalhes.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="163"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="163"/>
         <source>+</source>
-        <translation type="unfinished">+</translation>
+        <translation>+</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="178"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="178"/>
         <source>Zoom Slider</source>
-        <translation type="unfinished">Manipulador de ampliação</translation>
+        <translation>Controle Deslizante de Zoom</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="181"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="181"/>
         <source>Use this slider to adjust the zoom level of the map.</source>
-        <translation type="unfinished">Use este manipulador para ajustar o nível de ampliação do mapa.</translation>
+        <translation>Use este controle deslizante para ajustar o nível de zoom do mapa.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="209"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="209"/>
         <source>Zoom Out</source>
-        <translation type="unfinished">Reduzir</translation>
+        <translation>Reduzir</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="212"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="212"/>
         <source>Zoom out by pressing this button to see less detail.</source>
-        <translation type="unfinished">Diminua a ampliação pressionando este botão para ver menos detalhes.</translation>
+        <translation>Pressione este botão para reduzir o zoom e ver menos detalhes.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleNavigator.ui" line="221"/>
+        <location filename="../src/lib/marble/MarbleNavigator.ui" line="221"/>
         <source>-</source>
-        <translation type="unfinished">-</translation>
+        <translation>-</translation>
     </message>
 </context>
 <context>
     <name>MarblePluginSettingsWidget</name>
     <message>
-        <location filename="src/lib/marble/MarblePluginSettingsWidget.ui" line="17"/>
+        <location filename="../src/lib/marble/MarblePluginSettingsWidget.ui" line="17"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -972,1550 +1034,1547 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans Serif&apos;;&quot;&gt;This is Marble&apos;s machine room for advanced users. Here you can select and deselect the functionality that is provided through plugins. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans Serif&apos;;&quot;&gt;Deselecting a plugin will remove the functionality from the map, menus and toolbars. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans Serif&apos;;&quot;&gt;Also some of the plugins might allow for tweaking their configuration a bit. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans Serif&apos;;&quot;&gt;Esta é a sala de máquinas do Marble para usuários avançados. Aqui você pode selecionar e desmarcar a funcionalidade fornecida pelos plugins. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans Serif&apos;;&quot;&gt;Esta é a sala de máquinas do Marble para usuários avançados. Aqui você pode marcar e desmarcar as funcionalidades fornecidas por meio de plugins. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans Serif&apos;;&quot;&gt;Desmarcar um plugin removerá a funcionalidade do mapa, dos menus e das barras de ferramentas. &lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans Serif&apos;;&quot;&gt;Alguns plugins também podem permitir pequenos ajustes em sua configuração. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans Serif&apos;;&quot;&gt;Além disso, alguns dos plugins podem permitir ajustar um pouco suas configurações. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarblePluginSettingsWidget.ui" line="26"/>
+        <location filename="../src/lib/marble/MarblePluginSettingsWidget.ui" line="26"/>
         <source>P&amp;lugins</source>
-        <translation type="unfinished">P&amp;lugins</translation>
+        <translation>P&amp;lugins</translation>
     </message>
 </context>
 <context>
     <name>MarbleTimeSettingsWidget</name>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="23"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="23"/>
         <source>Time Zone</source>
-        <translation type="unfinished">Fuso horário</translation>
+        <translation>Fuso horário</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="29"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="29"/>
         <source>UTC</source>
-        <translation type="unfinished">UTC</translation>
+        <translation>UTC</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="39"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="39"/>
         <source>System time zone</source>
-        <translation type="unfinished">Fuso horário do sistema</translation>
+        <translation>Fuso horário do sistema</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="51"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="51"/>
         <source>Choose Time zone</source>
-        <translation type="unfinished">Escolher fuso horário</translation>
+        <translation>Escolher fuso horário</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="68"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="68"/>
         <source>Universal Time Coordinated</source>
-        <translation type="unfinished">Tempo Universal Coordenado (UTC)</translation>
+        <translation>Tempo Universal Coordenado</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="73"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="73"/>
         <source>European Central Time</source>
-        <translation type="unfinished">Horário da Europa Central</translation>
+        <translation>Hora Central Europeia</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="78"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="78"/>
         <source>Eastern European Time</source>
-        <translation type="unfinished">Horário do Leste Europeu</translation>
+        <translation>Hora da Europa Oriental</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="83"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="83"/>
         <source>Egypt Standard Time</source>
-        <translation type="unfinished">Horário Padrão do Egito</translation>
+        <translation>Hora Padrão do Egito</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="88"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="88"/>
         <source>Eastern African Time</source>
-        <translation type="unfinished">Horário da África Oriental</translation>
+        <translation>Hora da África Oriental</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="93"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="93"/>
         <source>Middle East Time</source>
-        <translation type="unfinished">Horário do Oriente Médio</translation>
+        <translation>Hora do Oriente Médio</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="98"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="98"/>
         <source>Near East Time</source>
-        <translation type="unfinished">Horário do Oriente Próximo</translation>
+        <translation>Hora do Oriente Próximo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="103"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="103"/>
         <source>Pakistan Lahore Time</source>
-        <translation type="unfinished">Horário do Paquistão</translation>
+        <translation>Hora de Lahore (Paquistão)</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="108"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="108"/>
         <source>India Standard Time</source>
-        <translation type="unfinished">Horário Padrão da Índia</translation>
+        <translation>Hora Padrão da Índia</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="113"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="113"/>
         <source>Bangladesh Standard Time</source>
-        <translation type="unfinished">Horário Padrão de Bangladesh</translation>
+        <translation>Hora Padrão de Bangladesh</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="118"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="118"/>
         <source>Vietnam Standard Time</source>
-        <translation type="unfinished">Horário Padrão do Vietnam</translation>
+        <translation>Hora Padrão do Vietnã</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="123"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="123"/>
         <source>China Taiwan Time</source>
-        <translation type="unfinished">Horário da China</translation>
+        <translation>Hora da China/Taiwan</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="128"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="128"/>
         <source>Japan Standard Time</source>
-        <translation type="unfinished">Horário Padrão do Japão</translation>
+        <translation>Hora Padrão do Japão</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="133"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="133"/>
         <source>Australia Central Time</source>
-        <translation type="unfinished">Horário da Austrália Central</translation>
+        <translation>Hora Central da Austrália</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="138"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="138"/>
         <source>Australia Eastern Time</source>
-        <translation type="unfinished">Horário da Austrália Oriental</translation>
+        <translation>Hora Oriental da Austrália</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="143"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="143"/>
         <source>Solomon Standard Time</source>
-        <translation type="unfinished">Horário Padrão das Ilhas Salomão</translation>
+        <translation>Hora Padrão das Ilhas Salomão</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="148"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="148"/>
         <source>New Zealand Standard Time</source>
-        <translation type="unfinished">Horário Padrão da Nova Zelândia</translation>
+        <translation>Hora Padrão da Nova Zelândia</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="153"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="153"/>
         <source>Midway Islands Time</source>
-        <translation type="unfinished">Horário Padrão de Samoa</translation>
+        <translation>Hora das Ilhas Midway</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="158"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="158"/>
         <source>Hawaii Standard Time</source>
-        <translation type="unfinished">Horário Padrão do Havaí</translation>
+        <translation>Hora Padrão do Havaí</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="163"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="163"/>
         <source>Alaska Standard Time</source>
-        <translation type="unfinished">Horário Padrão do Alasca</translation>
+        <translation>Hora Padrão do Alasca</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="168"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="168"/>
         <source>Pacific Standard Time</source>
-        <translation type="unfinished">Horário Padrão do Pacífico</translation>
+        <translation>Hora Padrão do Pacífico</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="173"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="173"/>
         <source>Phoenix Standard Time</source>
-        <translation type="unfinished">Horário Padrão de Phoenix</translation>
+        <translation>Hora Padrão de Phoenix</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="178"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="178"/>
         <source>Mountain Standard Time</source>
-        <translation type="unfinished">Horário Padrão da Montanha</translation>
+        <translation>Hora Padrão das Montanhas</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="183"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="183"/>
         <source>Central Standard Time</source>
-        <translation type="unfinished">Horário Padrão Central</translation>
+        <translation>Hora Padrão Central</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="188"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="188"/>
         <source>Eastern Standard Time</source>
-        <translation type="unfinished">Horário Padrão Oriental</translation>
+        <translation>Hora Padrão do Leste</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="193"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="193"/>
         <source>Indiana Eastern Standard Time</source>
-        <translation type="unfinished">Horário Padrão Oriental de Indiana</translation>
+        <translation>Hora Padrão do Leste de Indiana</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="198"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="198"/>
         <source>Puerto Rico and US Virgin Islands Time</source>
-        <translation type="unfinished">Horário de Porto Rico e das Ilhas Virgens Americanas</translation>
+        <translation>Hora de Porto Rico e Ilhas Virgens Americanas</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="203"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="203"/>
         <source>Canada Newfoundland Time</source>
-        <translation type="unfinished">Horário de Terra Nova</translation>
+        <translation>Hora da Terra Nova (Canadá)</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="208"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="208"/>
         <source>Argentina Standard Time</source>
-        <translation type="unfinished">Horário Padrão da Argentina</translation>
+        <translation>Hora Padrão da Argentina</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="213"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="213"/>
         <source>Brazil Eastern Time</source>
-        <translation type="unfinished">Horário do Leste do Brasil</translation>
+        <translation>Hora do Leste do Brasil</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="218"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="218"/>
         <source>Central African Time</source>
-        <translation type="unfinished">Horário da África Central</translation>
+        <translation>Hora da África Central</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="231"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="231"/>
         <source>When Marble starts</source>
-        <translation type="unfinished">Ao iniciar o Marble</translation>
+        <translation>Ao iniciar o Marble</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="237"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="237"/>
         <source>Load system time</source>
-        <translation type="unfinished">Carregar horário do sistema</translation>
+        <translation>Carregar hora do sistema</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleTimeSettingsWidget.ui" line="247"/>
+        <location filename="../src/lib/marble/MarbleTimeSettingsWidget.ui" line="247"/>
         <source>Load last session time</source>
-        <translation type="unfinished">Carregar horário da última sessão</translation>
+        <translation>Carregar hora da última sessão</translation>
     </message>
 </context>
 <context>
     <name>MarbleViewSettingsWidget</name>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="17"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="17"/>
         <source>&amp;Units</source>
-        <translation type="unfinished">&amp;Unidades</translation>
+        <translation>&amp;Unidades</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="35"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="35"/>
         <source>&amp;Distance:</source>
-        <translation type="unfinished">&amp;Distância:</translation>
+        <translation>&amp;Distância:</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="54"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="54"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;The unit that gets used to measure altitude, lengths and distances (e.g. km, mi, ft).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;A unidade que se costuma medir altitude, comprimentos e distâncias (ex.: km, mi, ft).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;A unidade usada para medir altitude, comprimentos e distâncias (ex.: km, mi, ft).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="61"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="61"/>
         <source>Kilometer, Meter</source>
-        <translation type="unfinished">Quilômetro, metro</translation>
+        <translation>Quilômetro, Metro</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="66"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="66"/>
         <source>Miles, Feet</source>
-        <translation type="unfinished">Milhas, pés</translation>
+        <translation>Milhas, Pés</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="71"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="71"/>
         <source>Nautical miles, Knots</source>
-        <translation type="unfinished">Milhas náuticas, nós</translation>
+        <translation>Milhas náuticas, Nós</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="85"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="85"/>
         <source>An&amp;gle:</source>
-        <translation type="unfinished">Ân&amp;gulo:</translation>
+        <translation>Ân&amp;gulo:</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="98"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="98"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Specifies the notation of angles in coordinates: By default the Degree-Minute-Second notation (e.g. 54°30&apos;00&quot; ) gets used. As an alternative you can choose decimal degrees (e.g. 54.5°).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especifica a notação dos ângulos nas coordenadas: Por padrão a notação Grau-Minuto-Segundo (ex.: 54°30&apos;00&quot; ) é usada. Como alternativa você pode escolher os graus decimais (ex.:54.5°).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especifica a notação dos ângulos nas coordenadas: por padrão, é usada a notação Grau-Minuto-Segundo (ex.: 54°30&apos;00&quot;). Como alternativa, você pode escolher graus decimais (ex.: 54.5°).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="105"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="105"/>
         <source>Degree (DMS)</source>
-        <translation type="unfinished">Graus (graus, minutos e segundos)</translation>
+        <translation>Graus (GMS)</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="110"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="110"/>
         <source>Degree (Decimal)</source>
-        <translation type="unfinished">Graus (decimal)</translation>
+        <translation>Graus (Decimal)</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="115"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="115"/>
         <source>Universal Transverse Mercator (UTM)</source>
-        <translation type="unfinished">Universal Transverse Mercator (UTM)</translation>
+        <translation>Universal Transversa de Mercator (UTM)</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="126"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="126"/>
         <source>Map &amp;Quality</source>
-        <translation type="unfinished">&amp;Qualidade do mapa</translation>
+        <translation>&amp;Qualidade do Mapa</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="144"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="144"/>
         <source>&amp;Still image:</source>
-        <translation type="unfinished">&amp;Imagem estática:</translation>
+        <translation>&amp;Imagem estática:</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="154"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="154"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Specifies the map quality that gets displayed while there is no user input. Usually this allows for high map quality as speed is no concern.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especifica a qualidade do mapa que é exibido enquanto não há entrada do usuário. Geralmente isto permite uma qualidade mais alta do mapa pois a velocidade não é uma preocupação.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especifica a qualidade do mapa exibida quando não há interação do usuário. Normalmente, isso permite uma alta qualidade de mapa, pois a velocidade não é uma preocupação.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="164"/>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="219"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="164"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="219"/>
         <source>Outline Quality</source>
-        <translation type="unfinished">Qualidade de esboço</translation>
+        <translation>Qualidade de Contorno</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="169"/>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="224"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="169"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="224"/>
         <source>Low Quality</source>
-        <translation type="unfinished">Baixa qualidade</translation>
+        <translation>Qualidade Baixa</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="174"/>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="229"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="174"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="229"/>
         <source>Normal</source>
-        <translation type="unfinished">Normal</translation>
+        <translation>Normal</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="179"/>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="234"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="179"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="234"/>
         <source>High Quality</source>
-        <translation type="unfinished">Alta qualidade</translation>
+        <translation>Qualidade Alta</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="184"/>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="239"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="184"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="239"/>
         <source>Print Quality</source>
-        <translation type="unfinished">Qualidade de impressão</translation>
+        <translation>Qualidade de Impressão</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="198"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="198"/>
         <source>During &amp;animations:</source>
-        <translation type="unfinished">Durante as &amp;animações:</translation>
+        <translation>Durante &amp;animações:</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="208"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="208"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Specifies the map quality that gets displayed during map animations (e.g. while dragging the globe). &lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especially on slow machines it is advisable to set this option to &quot;low quality&quot; as this will give better speed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especifica a qualidade do mapa que é exibida durante as animações do mapa (por exemplo, ao arrastar o globo). &lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especialmente em máquinas lentas, é aconselhável definir esta opção como &quot;baixa  qualidade&quot;, pois isso proporcionará maior velocidade.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especifica a qualidade do mapa exibida durante as animações do mapa (ex.: ao arrastar o globo). &lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Especialmente em máquinas lentas, é recomendável definir esta opção como &quot;qualidade baixa&quot;, pois isso proporcionará melhor velocidade.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="266"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="266"/>
         <source>&amp;Text Labels</source>
-        <translation type="unfinished">&amp;Etiquetas de texto</translation>
+        <translation>&amp;Rótulos de Texto</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="286"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="286"/>
         <source>&amp;Place names:</source>
-        <translation type="unfinished">&amp;Nomes dos lugares:</translation>
+        <translation>Nomes de &amp;locais:</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="299"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="299"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Places often have different names in different languages. The label on the map can show the name in the user&apos;s language. Alternatively it can display the name in the official language and glyphs of that place. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Lugares costumam ter nomes diferentes em idiomas diferentes. O rótulo no mapa pode mostrar o nome no idioma do usuário. Alternativamente, pode exibir o nome no idioma oficial e na grafia do local. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Os lugares geralmente têm nomes diferentes em idiomas diferentes. O rótulo no mapa pode exibir o nome no idioma do usuário. Como alternativa, pode exibir o nome no idioma e nos caracteres oficiais daquele local. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="306"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="306"/>
         <source>Custom &amp; Native Language</source>
-        <translation type="unfinished">Idiomas nativo e personalizado</translation>
+        <translation>Idioma Personalizado e Nativo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="311"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="311"/>
         <source>Custom Language</source>
-        <translation type="unfinished">Idioma personalizado</translation>
+        <translation>Idioma Personalizado</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="316"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="316"/>
         <source>Native Language</source>
-        <translation type="unfinished">Idioma nativo</translation>
+        <translation>Idioma Nativo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="340"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="340"/>
         <source>Default map &amp;font:</source>
-        <translation type="unfinished">&amp;Fonte padrão do mapa:</translation>
+        <translation>&amp;Fonte padrão do mapa:</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleViewSettingsWidget.ui" line="350"/>
+        <location filename="../src/lib/marble/MarbleViewSettingsWidget.ui" line="350"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;The default font that gets used on the map.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;A fonte padrão que é usada no mapa.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;A fonte padrão usada no mapa.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
     <name>Navigation</name>
     <message>
-        <location filename="src/plugins/render/navigation/navigation.ui" line="14"/>
+        <location filename="../src/plugins/render/navigation/navigation.ui" line="14"/>
         <source>Navigation</source>
-        <translation type="unfinished">Navegação</translation>
+        <translation>Navegação</translation>
     </message>
 </context>
 <context>
     <name>OpenCachingCacheDialog</name>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="14"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="14"/>
         <source>Dialog</source>
-        <translation type="unfinished">Janela</translation>
+        <translation>Diálogo</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="24"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="24"/>
         <source>General</source>
-        <translation type="unfinished">Geral</translation>
+        <translation>Geral</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="36"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="36"/>
         <source>Cache name:</source>
-        <translation type="unfinished">Nome do cache:</translation>
+        <translation>Nome do cache:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="43"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="63"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="83"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="103"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="123"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="143"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="163"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="183"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="203"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="223"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="243"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="263"/>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="283"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="43"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="63"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="83"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="103"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="123"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="143"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="163"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="183"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="203"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="223"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="243"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="263"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="283"/>
         <source>TextLabel</source>
         <comment>KDE::DoNotExtract</comment>
-        <translation type="unfinished"></translation>
+        <translation>Rótulo de texto</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="56"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="56"/>
         <source>User name:</source>
-        <translation type="unfinished">Nome do usuário:</translation>
+        <translation>Nome de usuário:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="76"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="76"/>
         <source>Type:</source>
-        <translation type="unfinished">Tipo:</translation>
+        <translation>Tipo:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="96"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="96"/>
         <source>Status:</source>
-        <translation type="unfinished">Status:</translation>
+        <translation>Status:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="116"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="116"/>
         <source>Country:</source>
-        <translation type="unfinished">País:</translation>
+        <translation>País:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="136"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="136"/>
         <source>Size:</source>
-        <translation type="unfinished">Tamanho:</translation>
+        <translation>Tamanho:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="156"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="156"/>
         <source>Difficulty:</source>
-        <translation type="unfinished">Dificuldade:</translation>
+        <translation>Dificuldade:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="176"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="176"/>
         <source>Terrain:</source>
-        <translation type="unfinished">Terreno:</translation>
+        <translation>Terreno:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="196"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="196"/>
         <source>Longitude:</source>
-        <translation type="unfinished">Longitude:</translation>
+        <translation>Longitude:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="216"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="216"/>
         <source>Latitude:</source>
-        <translation type="unfinished">Latitude:</translation>
+        <translation>Latitude:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="236"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="236"/>
         <source>Date hidden:</source>
-        <translation type="unfinished">Data de ocultação:</translation>
+        <translation>Data de ocultação:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="256"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="256"/>
         <source>Date created:</source>
-        <translation type="unfinished">Data de criação:</translation>
+        <translation>Data de criação:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="276"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="276"/>
         <source>Date last modified:</source>
-        <translation type="unfinished">Data da última modificação:</translation>
+        <translation>Data da última modificação:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="291"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="291"/>
         <source>Description</source>
-        <translation type="unfinished">Descrição</translation>
+        <translation>Descrição</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="308"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="308"/>
         <source>Log</source>
-        <translation type="unfinished">Log</translation>
+        <translation>Registro</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="346"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="346"/>
         <source>Previous</source>
-        <translation type="unfinished">Anterior</translation>
+        <translation>Anterior</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="356"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingCacheDialog.ui" line="356"/>
         <source>Next</source>
-        <translation type="unfinished">Próximo</translation>
+        <translation>Próximo</translation>
     </message>
 </context>
 <context>
     <name>OpenCachingConfigWidget</name>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="14"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="14"/>
         <source>Dialog</source>
-        <translation type="unfinished">Janela</translation>
+        <translation>Diálogo</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="20"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="20"/>
         <source>Filter</source>
-        <translation type="unfinished">Filtro</translation>
+        <translation>Filtro</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="26"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="26"/>
         <source>Maximum number of results:</source>
-        <translation type="unfinished">Número máximo de resultados:</translation>
+        <translation>Número máximo de resultados:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="36"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="36"/>
         <source>Minimum difficulty:</source>
-        <translation type="unfinished">Dificuldade mínima:</translation>
+        <translation>Dificuldade mínima:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="53"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="53"/>
         <source>Maximum difficulty:</source>
-        <translation type="unfinished">Dificuldade máxima:</translation>
+        <translation>Dificuldade máxima:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="70"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="70"/>
         <source>Maximum Distance:</source>
-        <translation type="unfinished">Distância máxima:</translation>
+        <translation>Distância máxima:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="87"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="87"/>
         <source>Time Range</source>
-        <translation type="unfinished">Intervalo de data</translation>
+        <translation>Intervalo de tempo</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="93"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="93"/>
         <source>Start:</source>
-        <translation type="unfinished">Início:</translation>
+        <translation>Início:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="104"/>
+        <location filename="../src/plugins/render/opencaching/OpenCachingConfigWidget.ui" line="104"/>
         <source>End:</source>
-        <translation type="unfinished">Fim:</translation>
+        <translation>Fim:</translation>
     </message>
 </context>
 <context>
     <name>OverviewMapConfigWidget</name>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="14"/>
         <source>Dialog</source>
-        <translation type="unfinished">Janela</translation>
+        <translation type="vanished">Diálogo</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="20"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="14"/>
+        <source>Overview Map Configuration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="20"/>
         <source>Map &amp;Image</source>
-        <translation type="unfinished">&amp;Imagem do mapa</translation>
+        <translation>&amp;Imagem do mapa</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="28"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="26"/>
         <source>&amp;Size:</source>
-        <translation type="unfinished">&amp;Tamanho:</translation>
+        <translation>&amp;Tamanho:</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="54"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="52"/>
         <source>x</source>
-        <translation type="unfinished">x</translation>
+        <translation>x</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="92"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="88"/>
         <source>C&amp;olors</source>
-        <translation type="unfinished">C&amp;ores</translation>
+        <translation>C&amp;ores</translation>
     </message>
     <message>
-        <location filename="src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="98"/>
+        <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="106"/>
+        <source>Position I&amp;ndicator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Position I&amp;ndicator:</source>
-        <translation type="unfinished">I&amp;ndicador de posição:</translation>
+        <translation type="vanished">I&amp;ndicador de Posição:</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="src/lib/marble/CacheStoragePolicy.cpp" line="39"/>
+        <location filename="../src/lib/marble/CacheStoragePolicy.cpp" line="39"/>
         <source>Unable to insert data into cache</source>
-        <translation type="unfinished">Não foi possível inserir os dados no cache</translation>
+        <translation>Não foi possível inserir dados no cache</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/FileManager.cpp" line="227"/>
+        <location filename="../src/lib/marble/FileManager.cpp" line="227"/>
         <source>File Parsing Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro de Análise de Arquivo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/handlers/dgml/DgmlMaximumTagHandler.cpp" line="49"/>
+        <location filename="../src/lib/marble/geodata/handlers/dgml/DgmlMaximumTagHandler.cpp" line="49"/>
         <source>Could not convert &lt;maximum&gt; child text content to integer. Was: &apos;%1&apos;</source>
-        <translation type="unfinished">Não foi possível converter &lt;maximum&gt; conteúdo do texto filho para inteiro. Era: &apos;%1&apos;</translation>
+        <translation>Não foi possível converter o conteúdo de texto filho &lt;maximum&gt; para inteiro. Era: &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/handlers/dgml/DgmlMinimumTagHandler.cpp" line="49"/>
+        <location filename="../src/lib/marble/geodata/handlers/dgml/DgmlMinimumTagHandler.cpp" line="49"/>
         <source>Could not convert &lt;minimum&gt; child text content to integer. Was: &apos;%1&apos;</source>
-        <translation type="unfinished">Não foi possível converter &lt;minimum&gt; conteúdo do texto filho para inteiro. Era: &apos;%1&apos;</translation>
+        <translation>Não foi possível converter o conteúdo de texto filho &lt;minimum&gt; para inteiro. Era: &apos;%1&apos;</translation>
     </message>
     <message numerus="yes">
-        <location filename="src/lib/marble/geodata/parser/GeoParser.cpp" line="107"/>
+        <location filename="../src/lib/marble/geodata/parser/GeoParser.cpp" line="107"/>
         <source>Parsing failed line %1. Still %n unclosed tag(s) after document end. </source>
-        <translation type="unfinished">
-            <numerusform>Falha na análise da linha %1. Ainda %n tag(s) não fechadas após o final do documento. </numerusform>
-            <numerusform>Falha na análise da linha %1. Ainda %n tag(s) não fechadas após o final do documento. </numerusform>
+        <translation>
+            <numerusform>Falha na análise na linha %1. Ainda há %n tag não fechada após o fim do documento. </numerusform>
+            <numerusform>Falha na análise na linha %1. Ainda há %n tags não fechadas após o fim do documento. </numerusform>
         </translation>
         <extra-plural>Parsing failed line %1. Still %n unclosed tags after document end.</extra-plural>
         <extra-singular>Parsing failed line %1. Still %n unclosed tag after document end.</extra-singular>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/parser/GeoParser.cpp" line="148"/>
+        <location filename="../src/lib/marble/geodata/parser/GeoParser.cpp" line="148"/>
         <source>Error parsing file at line: %1 and column %2 . </source>
-        <translation type="unfinished">Ocorreu um erro ao processar o arquivo na linha: %1 e coluna %2. </translation>
+        <translation>Erro ao analisar o arquivo na linha: %1 e coluna %2. </translation>
     </message>
     <message>
-        <location filename="src/lib/marble/geodata/parser/GeoParser.cpp" line="150"/>
+        <location filename="../src/lib/marble/geodata/parser/GeoParser.cpp" line="150"/>
         <source>This is an Invalid File</source>
-        <translation type="unfinished">Este arquivo é inválido</translation>
+        <translation>Este é um arquivo inválido</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MapThemeManager.cpp" line="446"/>
+        <location filename="../src/lib/marble/MapThemeManager.cpp" line="452"/>
         <source>Name</source>
-        <translation type="unfinished">Nome</translation>
+        <translation>Nome</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="76"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="76"/>
         <source>Marble Virtual Globe</source>
-        <translation type="unfinished">Marble - Globo Virtual</translation>
+        <translation>Marble Virtual Globe</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="94"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="94"/>
         <source>&lt;b&gt;Active Development Team of Marble&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Equipe de desenvolvimento ativa do Marble&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Equipe de desenvolvimento ativa do Marble&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="95"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="95"/>
         <source>&lt;p&gt;Torsten Rahn &lt;a href=&quot;mailto:rahn@kde.org&quot;&gt;rahn@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Developer and Original Author&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Torsten Rahn &lt;a href=&quot;mailto:rahn@kde.org&quot;&gt;rahn@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Desenvolvedor e autor original&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Torsten Rahn &lt;a href=&quot;mailto:rahn@kde.org&quot;&gt;rahn@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Desenvolvedor e autor original&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="97"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="97"/>
         <source>&lt;p&gt;Dennis Nienh&amp;uuml;ser &lt;a href=&quot;mailto:nienhueser@kde.org&quot;&gt;nienhueser@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Routing, Navigation, Mobile&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Dennis Nienh&amp;uuml;ser &lt;a href=&quot;mailto:earthwings@gentoo.org&quot;&gt;nienhueser@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Rotas, navegação, móvel&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Dennis Nienh&amp;uuml;ser &lt;a href=&quot;mailto:earthwings@gentoo.org&quot;&gt;nienhueser@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Rotas, navegação, móvel&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="99"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="99"/>
         <source>&lt;p&gt;Bernhard Beschow &lt;a href=&quot;mailto:bbeschow@cs.tu-berlin.de&quot;&gt;bbeschow@cs.tu-berlin.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;WMS Support, Mobile, Performance&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Bernhard Beschow &lt;a href=&quot;mailto:bbeschow@cs.tu-berlin.de&quot;&gt;bbeschow@cs.tu-berlin.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte ao WMS, móvel, performance&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Bernhard Beschow &lt;a href=&quot;mailto:bbeschow@cs.tu-berlin.de&quot;&gt;bbeschow@cs.tu-berlin.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte ao WMS, Móvel, Performance&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="101"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="101"/>
         <source>&lt;p&gt;Friedrich W. H. Kossebau, &lt;a href=&quot;mailto:kossebau@kde.org&quot;&gt;kossebau@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Plasma Integration, Bugfixes&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Friedrich W. H. Kossebau, &lt;a href=&quot;mailto:kossebau@kde.org&quot;&gt;kossebau@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Integração com o Plasma, correções de erros&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Friedrich W. H. Kossebau, &lt;a href=&quot;mailto:kossebau@kde.org&quot;&gt;kossebau@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Integração com o Plasma, correções de erros&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="103"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="103"/>
         <source>&lt;p&gt;Thibaut Gridel &lt;a href=&quot;mailto:tgridel@free.fr&quot;&gt;tgridel@free.fr&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Geodata&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Thibaut Gridel &lt;a href=&quot;mailto:tgridel@free.fr&quot;&gt;tgridel@free.fr&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Dados geográficos&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Thibaut Gridel &lt;a href=&quot;mailto:tgridel@free.fr&quot;&gt;tgridel@free.fr&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Dados geográficos&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="105"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="105"/>
         <source>&lt;p&gt;Jens-Michael Hoffmann &lt;a href=&quot;mailto:jensmh@gmx.de&quot;&gt;jensmh@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;OpenStreetMap Support, Download Management&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Jens-Michael Hoffmann &lt;a href=&quot;mailto:jensmh@gmx.de&quot;&gt;jensmh@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte ao OpenStreetMap, gerenciamento de downloads&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Jens-Michael Hoffmann &lt;a href=&quot;mailto:jensmh@gmx.de&quot;&gt;jensmh@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte ao OpenStreetMap, Gerenciamento de Downloads&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="107"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="107"/>
         <source>&lt;p&gt;Florian E&amp;szlig;er &lt;a href=&quot;mailto:f.esser@rwth-aachen.de&quot;&gt;f.esser@rwth-aachen.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Elevation Profile&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Florian E&amp;szlig;er &lt;a href=&quot;mailto:f.esser@rwth-aachen.de&quot;&gt;f.esser@rwth-aachen.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Perfil de elevação&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Florian E&amp;szlig;er &lt;a href=&quot;mailto:f.esser@rwth-aachen.de&quot;&gt;f.esser@rwth-aachen.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Perfil de Elevação&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="109"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="109"/>
         <source>&lt;p&gt;Wes Hardaker &lt;a href=&quot;mailto:marble@hardakers.net&quot;&gt;marble@hardakers.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Amateur Radio Support&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Wes Hardaker &lt;a href=&quot;mailto:marble@hardakers.net&quot;&gt;marble@hardakers.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte a rádio amador&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Wes Hardaker &lt;a href=&quot;mailto:marble@hardakers.net&quot;&gt;marble@hardakers.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte a Rádio Amador&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="111"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="111"/>
         <source>&lt;p&gt;Bastian Holst, &lt;a href=&quot;mailto:bastianholst@gmx.de&quot;&gt;bastianholst@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Online Services Support&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Bastian Holst, &lt;a href=&quot;mailto:bastianholst@gmx.de&quot;&gt;bastianholst@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte a serviços online&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Bastian Holst, &lt;a href=&quot;mailto:bastianholst@gmx.de&quot;&gt;bastianholst@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte a Serviços Online&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="113"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="113"/>
         <source>&lt;p&gt;Guillaume Martres, &lt;a href=&quot;mailto:smarter@ubuntu.com&quot;&gt;smarter@ubuntu.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Satellites&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Guillaume Martres, &lt;a href=&quot;mailto:smarter@ubuntu.com&quot;&gt;smarter@ubuntu.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Satélites&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Guillaume Martres, &lt;a href=&quot;mailto:smarter@ubuntu.com&quot;&gt;smarter@ubuntu.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Satélites&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="115"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="115"/>
         <source>&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner, &lt;a href=&quot;mailto:rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Planetary Satellites&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner, &lt;a href=&quot;mailto:rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Satélites planetários&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner, &lt;a href=&quot;mailto:rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Satélites planetários&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="117"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="117"/>
         <source>&lt;p&gt;Niko Sams &lt;a href=&quot;mailto:niko.sams@gmail.com&quot;&gt;niko.sams@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Routing, Elevation Profile&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Niko Sams &lt;a href=&quot;mailto:niko.sams@gmail.com&quot;&gt;niko.sams@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Rotas, perfil de elevação&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Niko Sams &lt;a href=&quot;mailto:niko.sams@gmail.com&quot;&gt;niko.sams@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Rotas, perfil de elevação&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="119"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="119"/>
         <source>&lt;p&gt;Patrick Spendrin &lt;a href=&quot;pspendrin@gmail.com&quot;&gt;pspendrin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;KML and Windows Support&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Patrick Spendrin &lt;a href=&quot;pspendrin@gmail.com&quot;&gt;pspendrin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;KML e suporte ao Windows&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Patrick Spendrin &lt;a href=&quot;pspendrin@gmail.com&quot;&gt;pspendrin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;KML e suporte ao Windows&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="121"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="121"/>
         <source>&lt;p&gt;Eckhart W&amp;ouml;rner &lt;a href=&quot;mailto:kde@ewsoftware.de&quot;&gt;kde@ewsoftware.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Bugfixes&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Eckhart W&amp;ouml;rner &lt;a href=&quot;mailto:kde@ewsoftware.de&quot;&gt;kde@ewsoftware.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Correções de erros&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Eckhart W&amp;ouml;rner &lt;a href=&quot;mailto:kde@ewsoftware.de&quot;&gt;kde@ewsoftware.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Correções de erros&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="123"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="123"/>
         <source>&lt;b&gt;Developers&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Desenvolvedores&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Desenvolvedores&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="124"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="124"/>
         <source>&lt;p&gt;M&amp;eacute;d&amp;eacute;ric Boquien &lt;a href=&quot;mailto:mboquien@free.fr&quot;&gt;mboquien@free.fr&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Astronomical Observatories&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;M&amp;eacute;d&amp;eacute;ric Boquien &lt;a href=&quot;mailto:mboquien@free.fr&quot;&gt;mboquien@free.fr&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Observatórios astronômicos&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;M&amp;eacute;d&amp;eacute;ric Boquien &lt;a href=&quot;mailto:mboquien@free.fr&quot;&gt;mboquien@free.fr&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Observatórios astronômicos&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="126"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="126"/>
         <source>&lt;p&gt;Harshit Jain &lt;a href=&quot;mailto:sonu.itbhu@googlemail.com&quot;&gt;sonu.itbhu@googlemail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Planet Filter, Bugfixes&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Harshit Jain &lt;a href=&quot;mailto:sonu.itbhu@googlemail.com&quot;&gt;sonu.itbhu@googlemail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Filtro de planeta e correções de erros&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Harshit Jain &lt;a href=&quot;mailto:sonu.itbhu@googlemail.com&quot;&gt;sonu.itbhu@googlemail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Filtro de planeta e correções de erros&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="128"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="128"/>
         <source>&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Proxy Support&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte a proxy&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Suporte a proxy&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="130"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="130"/>
         <source>&lt;p&gt;Pino Toscano &lt;a href=&quot;mailto:pino@kde.org&quot;&gt;pino@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Network plugins&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Pino Toscano &lt;a href=&quot;mailto:pino@kde.org&quot;&gt;pino@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Plugins de rede&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Pino Toscano &lt;a href=&quot;mailto:pino@kde.org&quot;&gt;pino@kde.org&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Plugins de rede&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="132"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="132"/>
         <source>&lt;p&gt;Henry de Valence &lt;a href=&quot;mailto:hdevalence@gmail.com&quot;&gt;hdevalence@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Marble Runners, World-Clock Plasmoid&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Henry de Valence &lt;a href=&quot;mailto:hdevalence@gmail.com&quot;&gt;hdevalence@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Executores do Marble, plasmoide do relógio mundial&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Henry de Valence &lt;a href=&quot;mailto:hdevalence@gmail.com&quot;&gt;hdevalence@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Executores do Marble, plasmoide do relógio mundial&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="134"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="134"/>
         <source>&lt;p&gt;Magnus Valle&lt;br /&gt;&lt;i&gt;Historical Maps&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Magnus Valle&lt;br /&gt;&lt;i&gt;Mapas históricos&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Magnus Valle&lt;br /&gt;&lt;i&gt;Mapas históricos&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="135"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="135"/>
         <source>&lt;p&gt;Inge Wallin &lt;a href=&quot;mailto:inge@lysator.liu.se&quot;&gt;inge@lysator.liu.se&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Original Co-Maintainer&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Inge Wallin &lt;a href=&quot;mailto:inge@lysator.liu.se&quot;&gt;inge@lysator.liu.se&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Co-mantenedor original&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Inge Wallin &lt;a href=&quot;mailto:inge@lysator.liu.se&quot;&gt;inge@lysator.liu.se&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Co-mantenedor original&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="137"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="137"/>
         <source>&lt;p&gt;&lt;i&gt;Development &amp;amp; Patches:&lt;/i&gt; Simon Schmeisser, Claudiu Covaci, David Roberts, Nikolas Zimmermann, Jan Becker, Stefan Asserh&amp;auml;ll, Laurent Montel, Prashanth Udupa, Anne-Marie Mahfouf, Josef Spillner, Frerich Raabe, Frederik Gladhorn, Fredrik H&amp;ouml;glund, Albert Astals Cid, Thomas Zander, Joseph Wenninger, Kris Thomsen, Daniel Molkentin  &lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;i&gt;Desenvolvimento e correções:&lt;/i&gt; Simon Schmeisser, Claudiu Covaci, David Roberts, Nikolas Zimmermann, Jan Becker, Stefan Asserh&amp;auml;ll, Laurent Montel, Prashanth Udupa, Anne-Marie Mahfouf, Josef Spillner, Frerich Raabe, Frederik Gladhorn, Fredrik H&amp;ouml;glund, Albert Astals Cid, Thomas Zander, Joseph Wenninger, Kris Thomsen, Daniel Molkentin &lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;i&gt;Desenvolvimento e correções:&lt;/i&gt; Simon Schmeisser, Claudiu Covaci, David Roberts, Nikolas Zimmermann, Jan Becker, Stefan Asserh&amp;auml;ll, Laurent Montel, Prashanth Udupa, Anne-Marie Mahfouf, Josef Spillner, Frerich Raabe, Frederik Gladhorn, Fredrik H&amp;ouml;glund, Albert Astals Cid, Thomas Zander, Joseph Wenninger, Kris Thomsen, Daniel Molkentin &lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="142"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="142"/>
         <source>&lt;p&gt;&lt;i&gt;Platforms &amp;amp; Distributions:&lt;/i&gt; Tim Sutton, Christian Ehrlicher, Ralf Habacker, Steffen Joeris, Marcus Czeslinski, Marcus D. Hanwell, Chitlesh Goorah, Sebastian Wiedenroth, Christophe Leske&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;i&gt;Plataformas e distribuições:&lt;/i&gt;Tim Sutton, Christian Ehrlicher, Ralf Habacker, Steffen Joeris, Marcus Czeslinski, Marcus D. Hanwell, Chitlesh Goorah, Sebastian Wiedenroth, Christophe Leske&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;i&gt;Plataformas e distribuições:&lt;/i&gt;Tim Sutton, Christian Ehrlicher, Ralf Habacker, Steffen Joeris, Marcus Czeslinski, Marcus D. Hanwell, Chitlesh Goorah, Sebastian Wiedenroth, Christophe Leske&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="145"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="145"/>
         <source>&lt;p&gt;&lt;i&gt;Artwork:&lt;/i&gt; Nuno Pinheiro, Torsten Rahn&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;i&gt;Arte:&lt;/i&gt; Nuno Pinheiro, Torsten Rahn&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;i&gt;Arte:&lt;/i&gt; Nuno Pinheiro, Torsten Rahn&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="146"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="146"/>
         <source>&lt;b&gt;Join us&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Junte-se a nós&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Junte-se a nós&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="147"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="147"/>
         <source>&lt;p&gt;You can reach the developers of the Marble Project at &lt;a href=&quot;mailto:marble-devel@kde.org&quot;&gt;marble-devel@kde.org&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Você pode encontrar os desenvolvedores do projeto Marble em &lt;a href=&quot;mailto:marble-devel@kde.org&quot;&gt;marble-devel@kde.org&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Você pode encontrar os desenvolvedores do projeto Marble em &lt;a href=&quot;mailto:marble-devel@kde.org&quot;&gt;marble-devel@kde.org&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="150"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="150"/>
         <source>&lt;b&gt;ESA - Summer of Code in Space&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;ESA - Summer of Code in Space&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;ESA - Summer of Code in Space&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="151"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="151"/>
         <source>&lt;p&gt; The Marble Team would like to thank its members who participated in ESA SoCiS for their successful work on Marble:&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt; A equipe do Marble gostaria de agradecer a seus membros que participaram no ESA SoCiS pelo seu trabalho bem-sucedido no Marble:&lt;/p&gt;</translation>
+        <translation>&lt;p&gt; A equipe do Marble gostaria de agradecer a seus membros que participaram no ESA SoCiS pelo seu trabalho bem-sucedido no Marble:&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="153"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="202"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="153"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="202"/>
         <source>&lt;p&gt;&lt;b&gt;2016&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2016&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2016&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="154"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="154"/>
         <source>&lt;p&gt;Judit Bartha, &lt;a href=&quot;mailto:bartha.m.judit@gmail.com&quot;&gt; bartha.m.judit@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Improving Marble&apos;s Satellite maps using Sentinel-2 mission data&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Judit Bartha, &lt;a href=&quot;mailto:bartha.m.judit@gmail.com&quot;&gt; bartha.m.judit@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Aprimorar os mapas de satélite do Marble usando os dados da missão Sentinel-2&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Judit Bartha, &lt;a href=&quot;mailto:bartha.m.judit@gmail.com&quot;&gt; bartha.m.judit@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Aprimorar os mapas de satélite do Marble usando os dados da missão Sentinel-2&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="156"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="208"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="156"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="208"/>
         <source>&lt;p&gt;&lt;b&gt;2015&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2015&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2015&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="157"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="157"/>
         <source>&lt;p&gt;Ana Badescu, &lt;a href=&quot;mailto:anabee.emacs@gmail.com&quot;&gt; anabee.emacs@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Integrate data provided by the Sentinel missions&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Ana Badescu, &lt;a href=&quot;mailto:anabee.emacs@gmail.com&quot;&gt; anabee.emacs@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Integrar dados fornecidos pelas missões Sentinel&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ana Badescu, &lt;a href=&quot;mailto:anabee.emacs@gmail.com&quot;&gt; anabee.emacs@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Integrar dados fornecidos pelas missões Sentinel&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="159"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="175"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="215"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="159"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="175"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="215"/>
         <source>&lt;p&gt;&lt;b&gt;2014&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2014&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2014&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="160"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="160"/>
         <source>&lt;p&gt;G&amp;#xE1;bor P&amp;#xE9;terffy, &lt;a href=&quot;mailto:peterffy95@gmail.com&quot;&gt; peterffy95@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Panoramic Picture Support for celestial bodies in Marble   &lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;G&amp;#xE1;bor P&amp;#xE9;terffy, &lt;a href=&quot;mailto:peterffy95@gmail.com&quot;&gt; peterffy95@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte a Imagens Panorâmicas para corpos celestes no Marble   &lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;G&amp;#xE1;bor P&amp;#xE9;terffy, &lt;a href=&quot;mailto:peterffy95@gmail.com&quot;&gt; peterffy95@gmail.com &lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte a Imagens Panorâmicas para corpos celestes no Marble   &lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="162"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="182"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="222"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="162"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="182"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="222"/>
         <source>&lt;p&gt;&lt;b&gt;2013&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2013&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2013&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="163"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="163"/>
         <source>&lt;p&gt;Marek Hakala, &lt;a href=&quot;mailto:hakala.marek@gmail.com&quot;&gt;hakala.marek@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Displaying Solar / Lunar Eclipses in Marble &lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Marek Hakala, &lt;a href=&quot;mailto:hakala.marek@gmail.com&quot;&gt;hakala.marek@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Exibição de eclipses solares/lunares no Marble &lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Marek Hakala, &lt;a href=&quot;mailto:hakala.marek@gmail.com&quot;&gt;hakala.marek@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Exibição de eclipses solares/lunares no Marble &lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="165"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="187"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="231"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="165"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="187"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="231"/>
         <source>&lt;p&gt;&lt;b&gt;2012&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2012&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2012&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="166"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="166"/>
         <source>&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner, &lt;a href=&quot;mailto:rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Visualization of planetary satellites&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner, &lt;a href=&quot;mailto:rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Visualização de satélites planetários&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner, &lt;a href=&quot;mailto:rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Visualização de satélites planetários&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="168"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="193"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="238"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="168"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="193"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="238"/>
         <source>&lt;p&gt;&lt;b&gt;2011&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2011&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2011&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="169"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="169"/>
         <source>&lt;p&gt;Guillaume Martres, &lt;a href=&quot;mailto:smarter@ubuntu.com&quot;&gt;smarter@ubuntu.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Visualization of Satellite Orbits&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Guillaume Martres, &lt;a href=&quot;mailto:smarter@ubuntu.com&quot;&gt;smarter@ubuntu.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Visualização de órbitas de satélites&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Guillaume Martres, &lt;a href=&quot;mailto:smarter@ubuntu.com&quot;&gt;smarter@ubuntu.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Visualização de órbitas de satélites&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="172"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="172"/>
         <source>&lt;b&gt;Google Code-in&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Google Code-in&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Google Code-in&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="173"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="173"/>
         <source>&lt;p&gt; The Marble Team would like to thank its members who participated in the Google Code-in for their successful work on Marble:&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt; A equipe do Marble gostaria de agradecer a seus membros que participaram no Google Code-in pelo seu trabalho bem-sucedido no Marble:&lt;/p&gt;</translation>
+        <translation>&lt;p&gt; A equipe do Marble gostaria de agradecer a seus membros que participaram no Google Code-in pelo seu trabalho bem-sucedido no Marble:&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="176"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="183"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="188"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="176"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="183"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="188"/>
         <source>Ilya Kowalewski &lt;a href=&quot;mailto:illya.kovalevskyy@gmail.com&quot;&gt;illya.kovalevskyy@gmail.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Ilya Kowalewski &lt;a href=&quot;mailto:illya.kovalevskyy@gmail.com&quot;&gt;illya.kovalevskyy@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Ilya Kowalewski &lt;a href=&quot;mailto:illya.kovalevskyy@gmail.com&quot;&gt;illya.kovalevskyy@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="177"/>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="184"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="177"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="184"/>
         <source>Mikhail Ivchenko &lt;a href=&quot;mailto:ematirov@gmail.com&quot;&gt;ematirov@gmail.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Mikhail Ivchenko &lt;a href=&quot;mailto:ematirov@gmail.com&quot;&gt;ematirov@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Mikhail Ivchenko &lt;a href=&quot;mailto:ematirov@gmail.com&quot;&gt;ematirov@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="178"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="178"/>
         <source>Sergey Popov &lt;a href=&quot;mailto:sergobot256@gmail.com&quot;&gt;sergobot256@gmail.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Sergey Popov &lt;a href=&quot;mailto:sergobot256@gmail.com&quot;&gt;sergobot256@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Sergey Popov &lt;a href=&quot;mailto:sergobot256@gmail.com&quot;&gt;sergobot256@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="179"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="179"/>
         <source>Daniel Pastushchak &lt;a href=&quot;mailto:danikpastushchak90@gmail.com&quot;&gt;danikpastushchak90@gmail.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Daniel Pastushchak &lt;a href=&quot;mailto:danikpastushchak90@gmail.com&quot;&gt;danikpastushchak90@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Daniel Pastushchak &lt;a href=&quot;mailto:danikpastushchak90@gmail.com&quot;&gt;danikpastushchak90@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="185"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="185"/>
         <source>Levente Kurusa &lt;a href=&quot;mailto:levex@linux.com&quot;&gt;levex@linux.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Levente Kurusa &lt;a href=&quot;mailto:levex@linux.com&quot;&gt;levex@linux.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Levente Kurusa &lt;a href=&quot;mailto:levex@linux.com&quot;&gt;levex@linux.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="186"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="186"/>
         <source>Benjamin Kaiser &lt;a href=&quot;mailto:benjaminjkaiser@gmail.com&quot;&gt;benjaminjkaiser@gmail.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Benjamin Kaiser &lt;a href=&quot;mailto:benjaminjkaiser@gmail.com&quot;&gt;benjaminjkaiser@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Benjamin Kaiser &lt;a href=&quot;mailto:benjaminjkaiser@gmail.com&quot;&gt;benjaminjkaiser@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="189"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="189"/>
         <source>Mohammed Nafees &lt;a href=&quot;mailto:nafees.technocool@gmail.com&quot;&gt;nafees.technocool@gmail.com&lt;/a&gt;&lt;/p&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Mohammed Nafees &lt;a href=&quot;mailto:nafees.technocool@gmail.com&quot;&gt;nafees.technocool@gmail.com&lt;/a&gt;&lt;/p&gt;&lt;br /&gt;</translation>
+        <translation>Mohammed Nafees &lt;a href=&quot;mailto:nafees.technocool@gmail.com&quot;&gt;nafees.technocool@gmail.com&lt;/a&gt;&lt;/p&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="191"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="191"/>
         <source>Mayank Madan &lt;a href=&quot;mailto:maddiemadan@gmail.com&quot;&gt;maddiemadan@gmail.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Mayank Madan &lt;a href=&quot;mailto:maddiemadan@gmail.com&quot;&gt;maddiemadan@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Mayank Madan &lt;a href=&quot;mailto:maddiemadan@gmail.com&quot;&gt;maddiemadan@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="192"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="192"/>
         <source>Timothy Lanzi &lt;a href=&quot;mailto:trlanzi@gmail.com&quot;&gt;trlanzi@gmail.com&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">Timothy Lanzi &lt;a href=&quot;mailto:trlanzi@gmail.com&quot;&gt;trlanzi@gmail.com&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>Timothy Lanzi &lt;a href=&quot;mailto:trlanzi@gmail.com&quot;&gt;trlanzi@gmail.com&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="194"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="194"/>
         <source>&lt;p&gt;Utku Ayd&amp;#x131;n &lt;a href=&quot;mailto:utkuaydin34@gmail.com&quot;&gt;utkuaydin34@gmail.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Utku Ayd&amp;#x131;n &lt;a href=&quot;mailto:utkuaydin34@gmail.com&quot;&gt;utkuaydin34@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>&lt;p&gt;Utku Ayd&amp;#x131;n &lt;a href=&quot;mailto:utkuaydin34@gmail.com&quot;&gt;utkuaydin34@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="195"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="195"/>
         <source>Daniel Marth &lt;a href=&quot;mailto:danielmarth@gmx.at&quot;&gt;danielmarth@gmx.at&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Daniel Marth &lt;a href=&quot;mailto:danielmarth@gmx.at&quot;&gt;danielmarth@gmx.at&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Daniel Marth &lt;a href=&quot;mailto:danielmarth@gmx.at&quot;&gt;danielmarth@gmx.at&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="196"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="196"/>
         <source>Cezar Mocan &lt;a href=&quot;mailto:mocancezar@gmail.com&quot;&gt;mocancezar@gmail.com&lt;/a&gt;&lt;br /&gt;</source>
-        <translation type="unfinished">Cezar Mocan &lt;a href=&quot;mailto:mocancezar@gmail.com&quot;&gt;mocancezar@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
+        <translation>Cezar Mocan &lt;a href=&quot;mailto:mocancezar@gmail.com&quot;&gt;mocancezar@gmail.com&lt;/a&gt;&lt;br /&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="197"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="197"/>
         <source>Furkan &amp;Uuml;z&amp;uuml;mc&amp;uuml; &lt;a href=&quot;mailto:furkanuzumcu@gmail.com&quot;&gt;furkanuzumcu@gmail.com&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">Furkan &amp;Uuml;z&amp;uuml;mc&amp;uuml; &lt;a href=&quot;mailto:furkanuzumcu@gmail.com&quot;&gt;furkanuzumcu@gmail.com&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>Furkan &amp;Uuml;z&amp;uuml;mc&amp;uuml; &lt;a href=&quot;mailto:furkanuzumcu@gmail.com&quot;&gt;furkanuzumcu@gmail.com&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="199"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="199"/>
         <source>&lt;b&gt;Google Summer of Code&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Google Summer of Code&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Google Summer of Code&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="200"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="200"/>
         <source>&lt;p&gt; The Marble Team would like to thank its members who participated in the Google Summer of Code for their successful work on Marble:&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt; A equipe do Marble gostaria de agradecer a seus membros que participaram no Google Summer of Code pelo seu trabalho bem-sucedido no Marble:&lt;/p&gt;</translation>
+        <translation>&lt;p&gt; A equipe do Marble gostaria de agradecer a seus membros que participaram no Google Summer of Code pelo seu trabalho bem-sucedido no Marble:&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="203"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="203"/>
         <source>&lt;p&gt;Dávid Kolozsvári &lt;a href=&quot;freedawson@gmail.com&quot;&gt;freedawson@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Fluent graphics across every tile level in Marble&apos;s OSM vector map&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Dávid Kolozsvári &lt;a href=&quot;freedawson@gmail.com&quot;&gt;freedawson@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Gráficos fluentes através de cada nível de blocos no mapa vetorial OSM no Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Dávid Kolozsvári &lt;a href=&quot;freedawson@gmail.com&quot;&gt;freedawson@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Gráficos fluentes através de cada nível de blocos no mapa vetorial OSM no Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="205"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="205"/>
         <source>&lt;p&gt;Akshat Tandon &lt;a href=&quot;akshat.tandon@research.iiit.ac.in&quot;&gt;akshat.tandon@research.iiit.ac.in&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Support for medium and low tile levels in the OSM Vector Map of Marble&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Akshat Tandon &lt;a href=&quot;akshat.tandon@research.iiit.ac.in&quot;&gt;akshat.tandon@research.iiit.ac.in&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte aos níveis de bloco médio e baixo no mapa vetorial OSM do Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Akshat Tandon &lt;a href=&quot;akshat.tandon@research.iiit.ac.in&quot;&gt;akshat.tandon@research.iiit.ac.in&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte aos níveis de bloco médio e baixo no mapa vetorial OSM do Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="209"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="209"/>
         <source>&lt;p&gt;Dávid Kolozsvári &lt;a href=&quot;freedawson@gmail.com&quot;&gt;freedawson@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Improve Marble&apos;s OSM vector rendering support&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Dávid Kolozsvári &lt;a href=&quot;freedawson@gmail.com&quot;&gt;freedawson@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Aprimorar o suporte à renderização de vetores OSM do Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Dávid Kolozsvári &lt;a href=&quot;freedawson@gmail.com&quot;&gt;freedawson@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Aprimorar o suporte à renderização de vetores OSM do Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="211"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="211"/>
         <source>&lt;p&gt;Gábor Péterffy &lt;a href=&quot;gabor.peterffy@gmail.com&quot;&gt;gabor.peterffy@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Porting Marble to Android platform&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Gábor Péterffy &lt;a href=&quot;gabor.peterffy@gmail.com&quot;&gt;gabor.peterffy@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Portar o Marble para a plataforma Android&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Gábor Péterffy &lt;a href=&quot;gabor.peterffy@gmail.com&quot;&gt;gabor.peterffy@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Portar o Marble para a plataforma Android&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="213"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="213"/>
         <source>&lt;p&gt;Marius Valeriu Stanciu &lt;a href=&quot;stanciumarius94@gmail.com&quot;&gt;stanciumarius94@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Offering OpenStreetMap support and improving Edit Mode for Marble&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Marius Valeriu Stanciu &lt;a href=&quot;stanciumarius94@gmail.com&quot;&gt;stanciumarius94@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Oferecer suporte ao OpenStreetMap  e aprimorar o modo de edição para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Marius Valeriu Stanciu &lt;a href=&quot;stanciumarius94@gmail.com&quot;&gt;stanciumarius94@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Oferecer suporte ao OpenStreetMap  e aprimorar o modo de edição para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="216"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="216"/>
         <source>&lt;p&gt;Abhinav Gangwar &lt;a href=&quot;abhgang@gmail.com&quot;&gt;abhgang@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Marble Game&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Abhinav Gangwar &lt;a href=&quot;abhgang@gmail.com&quot;&gt;abhgang@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Marble Game&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Abhinav Gangwar &lt;a href=&quot;abhgang@gmail.com&quot;&gt;abhgang@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Marble Game&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="218"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="218"/>
         <source>&lt;p&gt;Calin Cruceru &lt;a href=&quot;crucerucalincristian@gmail.com&quot;&gt;crucerucalincristian@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Editing Mode for Polygons&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Calin Cruceru &lt;a href=&quot;crucerucalincristian@gmail.com&quot;&gt;crucerucalincristian@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Modo de Edição para Polígonos&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Calin Cruceru &lt;a href=&quot;crucerucalincristian@gmail.com&quot;&gt;crucerucalincristian@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Modo de Edição para Polígonos&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="220"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="220"/>
         <source>&lt;p&gt;Sanjiban Bairagya &lt;a href=&quot;sanjiban22393@gmail.com&quot;&gt;sanjiban22393@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Interactive Tours &lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Sanjiban Bairagya &lt;a href=&quot;sanjiban22393@gmail.com&quot;&gt;sanjiban22393@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Passeios Interativos &lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Sanjiban Bairagya &lt;a href=&quot;sanjiban22393@gmail.com&quot;&gt;sanjiban22393@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Passeios Interativos &lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="223"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="223"/>
         <source>&lt;p&gt;Adrian Draghici &lt;a href=&quot;draghici.adrian.b@gmail.com&quot;&gt;draghici.adrian.b@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Marble KML Map Editor&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Adrian Draghici &lt;a href=&quot;draghici.adrian.b@gmail.com&quot;&gt;draghici.adrian.b@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Editor de Mapas KML do Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Adrian Draghici &lt;a href=&quot;draghici.adrian.b@gmail.com&quot;&gt;draghici.adrian.b@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Editor de Mapas KML do Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="225"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="225"/>
         <source>&lt;p&gt;Andrei Duma &lt;a href=&quot;andrei.duma.dorian@gmail.com&quot;&gt;andrei.duma.dorian@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Marble meets ownCloud&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Andrei Duma &lt;a href=&quot;andrei.duma.dorian@gmail.com&quot;&gt;andrei.duma.dorian@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Marble descobre o ownCloud&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Andrei Duma &lt;a href=&quot;andrei.duma.dorian@gmail.com&quot;&gt;andrei.duma.dorian@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Marble descobre o ownCloud&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="227"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="227"/>
         <source>&lt;p&gt;Utku Ayd&amp;#x131;n &lt;a href=&quot;utkuaydin34@gmail.com&quot;&gt;utkuaydin34@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: ownCloud storage and synchronization for Marble &lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Utku Ayd&amp;#x131;n &lt;a href=&quot;utkuaydin34@gmail.com&quot;&gt;utkuaydin34@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Armazenamento e sincronização no ownCloud para o Marble &lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Utku Ayd&amp;#x131;n &lt;a href=&quot;utkuaydin34@gmail.com&quot;&gt;utkuaydin34@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Armazenamento e sincronização no ownCloud para o Marble &lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="229"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="229"/>
         <source>&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner &lt;a href=&quot;rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: OpenGL SceneGraph&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner &lt;a href=&quot;rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Cenário Gráfico OpenGL&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ren&amp;#xE9; K&amp;#xFC;ttner &lt;a href=&quot;rene@bitkanal.net&quot;&gt;rene@bitkanal.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Cenário Gráfico OpenGL&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="232"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="232"/>
         <source>&lt;p&gt;Ander Pijoan &lt;a href=&quot;ander.pijoan@deusto.es&quot;&gt;ander.pijoan@deusto.es&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: OpenStreetMap Vector Rendering&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Ander Pijoan &lt;a href=&quot;ander.pijoan@deusto.es&quot;&gt;ander.pijoan@deusto.es&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Renderização de Vetores do OpenStreetMap&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ander Pijoan &lt;a href=&quot;ander.pijoan@deusto.es&quot;&gt;ander.pijoan@deusto.es&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Renderização de Vetores do OpenStreetMap&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="234"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="234"/>
         <source>&lt;p&gt;Cezar Mocan &lt;a href=&quot;mocancezar@gmail.com&quot;&gt;mocancezar@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Natural Earth Vector Map&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Cezar Mocan &lt;a href=&quot;mocancezar@gmail.com&quot;&gt;mocancezar@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Mapa de Vetores Natural Earth&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Cezar Mocan &lt;a href=&quot;mocancezar@gmail.com&quot;&gt;mocancezar@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Mapa de Vetores Natural Earth&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="236"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="236"/>
         <source>&lt;p&gt;Bernhard Beschow &lt;a href=&quot;bbeschow@cs.tu-berlin.de&quot;&gt;bbeschow@cs.tu-berlin.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: OpenGL Mode for Marble&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Bernhard Beschow &lt;a href=&quot;bbeschow@cs.tu-berlin.de&quot;&gt;bbeschow@cs.tu-berlin.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Modo OpenGL para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Bernhard Beschow &lt;a href=&quot;bbeschow@cs.tu-berlin.de&quot;&gt;bbeschow@cs.tu-berlin.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Modo OpenGL para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="239"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="239"/>
         <source>&lt;p&gt;Konstantin Oblaukhov &lt;a href=&quot;oblaukhov.konstantin@gmail.com&quot;&gt;oblaukhov.konstantin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: OpenStreetMap Vector Rendering&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Konstantin Oblaukhov &lt;a href=&quot;oblaukhov.konstantin@gmail.com&quot;&gt;oblaukhov.konstantin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Renderização de vetor do OpenStreetMap&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Konstantin Oblaukhov &lt;a href=&quot;oblaukhov.konstantin@gmail.com&quot;&gt;oblaukhov.konstantin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Renderização de vetor do OpenStreetMap&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="242"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="242"/>
         <source>&lt;p&gt;Daniel Marth &lt;a href=&quot;danielmarth@gmx.at&quot;&gt;danielmarth@gmx.at&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Marble Touch on MeeGo&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Daniel Marth &lt;a href=&quot;danielmarth@gmx.at&quot;&gt;danielmarth@gmx.at&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Marble Touch no MeeGo&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Daniel Marth &lt;a href=&quot;danielmarth@gmx.at&quot;&gt;danielmarth@gmx.at&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Marble Touch no MeeGo&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="244"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="244"/>
         <source>&lt;p&gt;&lt;b&gt;2010&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2010&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2010&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="245"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="245"/>
         <source>&lt;p&gt;Gaurav Gupta &lt;a href=&quot;mailto:1989.gaurav@gmail.com&quot;&gt;1989.gaurav@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Bookmarks&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Gaurav Gupta &lt;a href=&quot;mailto:1989.gaurav@gmail.com&quot;&gt;1989.gaurav@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Favoritos&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Gaurav Gupta &lt;a href=&quot;mailto:1989.gaurav@gmail.com&quot;&gt;1989.gaurav@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Favoritos&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="247"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="247"/>
         <source>&lt;p&gt;Harshit Jain &lt;a href=&quot;mailto:hjain.itbhu@gmail.com&quot;&gt;hjain.itbhu@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Time Support&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Harshit Jain &lt;a href=&quot;mailto:hjain.itbhu@gmail.com&quot;&gt;hjain.itbhu@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte para Tempos&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Harshit Jain &lt;a href=&quot;mailto:hjain.itbhu@gmail.com&quot;&gt;hjain.itbhu@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte para Tempos&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="249"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="249"/>
         <source>&lt;p&gt;Siddharth Srivastava &lt;a href=&quot;mailto:akssps011@gmail.com&quot;&gt;akssps011@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Turn-by-turn Navigation&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Siddharth Srivastava &lt;a href=&quot;mailto:akssps011@gmail.com&quot;&gt;akssps011@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Navegação por Passos&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Siddharth Srivastava &lt;a href=&quot;mailto:akssps011@gmail.com&quot;&gt;akssps011@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Navegação por Passos&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="251"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="251"/>
         <source>&lt;p&gt;&lt;b&gt;2009&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2009&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2009&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="252"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="252"/>
         <source>&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: OSM Annotation&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Anotações no OSM&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Anotações no OSM&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="254"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="254"/>
         <source>&lt;p&gt;Bastian Holst &lt;a href=&quot;mailto:bastianholst@gmx.de&quot;&gt;bastianholst@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Online Services&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Bastian Holst &lt;a href=&quot;mailto:bastianholst@gmx.de&quot;&gt;bastianholst@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Serviços online&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Bastian Holst &lt;a href=&quot;mailto:bastianholst@gmx.de&quot;&gt;bastianholst@gmx.de&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Serviços online&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="256"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="256"/>
         <source>&lt;p&gt;&lt;b&gt;2008&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;2008&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;2008&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="257"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="257"/>
         <source>&lt;p&gt;Patrick Spendrin &lt;a href=&quot;pspendrin@gmail.com&quot;&gt;pspendrin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Vector Tiles for Marble&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Patrick Spendrin &lt;a href=&quot;pspendrin@gmail.com&quot;&gt;pspendrin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Padrões vetoriais para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Patrick Spendrin &lt;a href=&quot;pspendrin@gmail.com&quot;&gt;pspendrin@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Padrões vetoriais para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="259"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="259"/>
         <source>&lt;p&gt;Shashank Singh &lt;a href=&quot;mailto:shashank.personal@gmail.com&quot;&gt;shashank.personal@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Panoramio / Wikipedia -photo support for Marble&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Shashank Singh &lt;a href=&quot;mailto:shashank.personal@gmail.com&quot;&gt;shashank.personal@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Panoramio/Wikipédia - suporte a fotos para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Shashank Singh &lt;a href=&quot;mailto:shashank.personal@gmail.com&quot;&gt;shashank.personal@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Panoramio/Wikipédia - suporte a fotos para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="261"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="261"/>
         <source>&lt;b&gt;2007&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;2007&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;2007&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="262"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="262"/>
         <source>&lt;p&gt;Carlos Licea &lt;a href=&quot;mailto:carlos.licea@kdemail.net&quot;&gt;carlos.licea@kdemail.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: Equirectangular Projection (&quot;Flat Map&quot;)&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Carlos Licea &lt;a href=&quot;mailto:carlos.licea@kdemail.net&quot;&gt;carlos.licea@kdemail.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Projeção cilíndrica equidistante (&quot;Mapa plano&quot;)&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Carlos Licea &lt;a href=&quot;mailto:carlos.licea@kdemail.net&quot;&gt;carlos.licea@kdemail.net&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Projeção cilíndrica equidistante (&quot;Mapa plano&quot;)&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="264"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="264"/>
         <source>&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: GPS Support for Marble&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte a GPS para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Andrew Manson &lt;a href=&quot;mailto:g.real.ate@gmail.com&quot;&gt;g.real.ate@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte a GPS para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="266"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="266"/>
         <source>&lt;p&gt;Murad Tagirov &lt;a href=&quot;mailto:tmurad@gmail.com&quot;&gt;tmurad@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Project: KML Support for Marble&lt;/i&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Murad Tagirov &lt;a href=&quot;mailto:tmurad@gmail.com&quot;&gt;tmurad@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte a KML para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Murad Tagirov &lt;a href=&quot;mailto:tmurad@gmail.com&quot;&gt;tmurad@gmail.com&lt;/a&gt;&lt;br /&gt;&lt;i&gt;Projeto: Suporte a KML para o Marble&lt;/i&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="268"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="268"/>
         <source>&lt;p&gt;... and of course we&apos;d like to thank the people at Google Inc. for making these projects possible.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;... e é claro gostaríamos de agradecer ao pessoal do Google Inc. por tornar estes projetos possíveis.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;... e é claro gostaríamos de agradecer ao pessoal do Google Inc. por tornar estes projetos possíveis.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="270"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="270"/>
         <source>&lt;b&gt;Credits&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Créditos&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Créditos&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="271"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="271"/>
         <source>&lt;p&gt;&lt;i&gt;Various Suggestions &amp;amp; Testing:&lt;/i&gt; Stefan Jordan, Robert Scott, Lubos Petrovic, Benoit Sigoure, Martin Konold, Matthias Welwarsky, Rainer Endres, Luis Silva, Ralf Gesellensetter, Tim Alder&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;i&gt;Várias sugestões e testes:&lt;/i&gt; Stefan Jordan, Robert Scott, Lubos Petrovic, Benoit Sigoure, Martin Konold, Matthias Welwarsky, Rainer Endres, Luis Silva, Ralf Gesellensetter, Tim Alder&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;i&gt;Várias sugestões e testes:&lt;/i&gt; Stefan Jordan, Robert Scott, Lubos Petrovic, Benoit Sigoure, Martin Konold, Matthias Welwarsky, Rainer Endres, Luis Silva, Ralf Gesellensetter, Tim Alder&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="274"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="274"/>
         <source>&lt;p&gt; We&apos;d especially like to thank John Layt who provided an important source of inspiration by creating Marble&apos;s predecessor &quot;Kartographer&quot;.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt; Gostaríamos de agradecer especialmente a John Layt que forneceu uma fonte importante de inspiração ao criar o antecessor do Marble, o &quot;Kartographer&quot;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt; Gostaríamos de agradecer especialmente a John Layt que forneceu uma fonte importante de inspiração ao criar o antecessor do Marble, o &quot;Kartographer&quot;.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="285"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="285"/>
         <source>&lt;b&gt;Maps&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Mapas&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Mapas&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="286"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="286"/>
         <source>&lt;p&gt;&lt;i&gt;Blue Marble Next Generation (500 m / pixel)&lt;/i&gt;&lt;br /&gt;NASA Goddard Space Flight Center Earth Observatory &lt;a href=&quot;http://earthobservatory.nasa.gov/Newsroom/BlueMarble/&quot;&gt;http://earthobservatory.nasa.gov/Newsroom/BlueMarble/&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;i&gt;Blue Marble Next Generation (500 m / pixel)&lt;/i&gt;&lt;br /&gt;Observatório da Terra do Centro de Voo Espacial Goddard da NASA &lt;a href=&quot;http://earthobservatory.nasa.gov/Newsroom/BlueMarble/&quot;&gt;http://earthobservatory.nasa.gov/Newsroom/BlueMarble/&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;i&gt;Blue Marble Next Generation (500 m / pixel)&lt;/i&gt;&lt;br /&gt;Observatório da Terra do Centro de Voo Espacial Goddard da NASA &lt;a href=&quot;http://earthobservatory.nasa.gov/Newsroom/BlueMarble/&quot;&gt;http://earthobservatory.nasa.gov/Newsroom/BlueMarble/&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="290"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="290"/>
         <source>&lt;p&gt;&lt;i&gt;Earth&apos;s City Lights&lt;/i&gt;&lt;br /&gt;Data courtesy Marc Imhoff of NASA GSFC and Christopher Elvidge of NOAA NGDC. Image by Craig Mayhew and Robert Simmon, NASA GSFC.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;i&gt;Luzes das cidades da Terra&lt;/i&gt;&lt;br /&gt;Cortesia dos dados Marc Imhoff do GSFC da NASA e Christopher Elvidge do NOAA NGDC. Imagem por Craig Mayhew e Robert Simmon, GSFC da NASA.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;i&gt;Luzes das cidades da Terra&lt;/i&gt;&lt;br /&gt;Cortesia dos dados Marc Imhoff do GSFC da NASA e Christopher Elvidge do NOAA NGDC. Imagem por Craig Mayhew e Robert Simmon, GSFC da NASA.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="293"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="293"/>
         <source>&lt;p&gt;&lt;i&gt;Shuttle Radar Topography Mission (SRTM30, 1 km / pixel )&lt;/i&gt;&lt;br /&gt;NASA Jet Propulsion Laboratory &lt;a href=&quot;http://www2.jpl.nasa.gov/srtm/&quot;&gt;http://www2.jpl.nasa.gov/srtm/&lt;/a&gt;&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="296"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="296"/>
         <source>&lt;p&gt;&lt;i&gt;Micro World Data Bank in Polygons (&quot;MWDB-POLY / MWDBII&quot;)&lt;/i&gt;&lt;br /&gt;CIA ; Global Associates, Ltd.; Fred Pospeschil and Antonio Rivera&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;i&gt;Micro banco de dados mundial em polígonos (&quot;MWDB-POLY / MWDBII&quot;)&lt;/i&gt;&lt;br /&gt;CIA ; Global Associates, Ltd.; Fred Pospeschil e Antonio Rivera&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;i&gt;Micro banco de dados mundial em polígonos (&quot;MWDB-POLY / MWDBII&quot;)&lt;/i&gt;&lt;br /&gt;CIA ; Global Associates, Ltd.; Fred Pospeschil e Antonio Rivera&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="298"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="298"/>
         <source>&lt;p&gt;&lt;i&gt;Temperature and Precipitation Maps (July and December)&lt;/i&gt;&lt;br /&gt;A combination of two datasets:&lt;ul&gt;&lt;li&gt;Legates, D.R. and Willmott, C.J. 1989. Average Monthly Surface Air Temperature and Precipitation. Digital Raster Data on a .5 degree Geographic (lat/long) 361x721 grid (centroid-registered on .5 degree meridians). Boulder CO: National Center for Atmospheric Research. &lt;a href=&quot;http://www.ngdc.noaa.gov/ecosys/cdroms/ged_iia/datasets/a04/lw.htm&quot;&gt;http://www.ngdc.noaa.gov/ecosys/cdroms/ged_iia/datasets/a04/lw.htm&lt;/a&gt;&lt;/li&gt;&lt;li&gt;CRU CL 2.0: New, M., Lister, D., Hulme, M. and Makin, I., 2002: A high-resolution data set of surface climate over global land areas. Climate Research 21.&lt;a href=&quot;http://www.cru.uea.ac.uk/cru/data/hrg&quot;&gt;http://www.cru.uea.ac.uk/cru/data/hrg&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="310"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="310"/>
         <source>&lt;b&gt;Street Map&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Mapa de ruas&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Mapa de ruas&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="311"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="311"/>
         <source>&lt;p&gt;&lt;i&gt;OpenStreetMap&lt;/i&gt;&lt;br /&gt;The street maps used in Marble via download are provided by the &lt;a href=&quot;http://www.openstreetmap.org&quot;&gt;OpenStreetMap&lt;/a&gt; Project (&quot;OSM&quot;). OSM is an open community which creates free editable maps.&lt;br /&gt;&lt;i&gt;License&lt;/i&gt;: OpenStreetMap data can be used freely under the terms of the &lt;a href=&quot;http://wiki.openstreetmap.org/index.php/OpenStreetMap_License&quot;&gt;Creative Commons Attribution-ShareAlike 2.0 license&lt;/a&gt;.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="318"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="318"/>
         <source>&lt;p&gt;&lt;i&gt;Icons&lt;/i&gt;&lt;br /&gt;Some icons are taken from &lt;a href=&quot;http://www.sjjb.co.uk/mapicons&quot;&gt;SJJB Management&lt;/a&gt; and &lt;a href=&quot;http://thenounproject.com&quot;&gt;NounProject&lt;/a&gt;. These icons can be used freely under the terms of the &lt;a href=&quot;http://creativecommons.org/publicdomain/zero/1.0/&quot;&gt;CC0 1.0 Universal&lt;/a&gt; license.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="322"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="322"/>
         <source>&lt;p&gt;Some icons are taken from &lt;a href=&quot;http://fortawesome.github.com/Font-Awesome&quot;&gt;Font Awesome&lt;/a&gt;. These icons can be used freely under the terms of the &lt;a href=&quot;http://creativecommons.org/licenses/by/3.0/&quot;&gt;CC BY 3.0&lt;/a&gt; license.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="325"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="325"/>
         <source>&lt;p&gt;&lt;i&gt;OpenRouteService&lt;/i&gt;&lt;br /&gt;Some of the routes used in Marble via download are provided by the &lt;a href=&quot;http://www.openrouteservice.org&quot;&gt;OpenRouteService&lt;/a&gt; Project (&quot;ORS&quot;). &lt;br /&gt;&lt;i&gt;License&lt;/i&gt;: OpenRouteService data can be used freely under the terms of the &lt;a href=&quot;http://wiki.openstreetmap.org/index.php/OpenStreetMap_License&quot;&gt;Creative Commons Attribution-ShareAlike 2.0 license&lt;/a&gt;.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="331"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="331"/>
         <source>&lt;p&gt;&lt;i&gt;Open Source Routing Machine&lt;/i&gt;&lt;br /&gt;Some of the routes used in Marble via download are provided by the &lt;a href=&quot;http://project-osrm.org&quot;&gt;Open Source Routing Machine&lt;/a&gt; Project (&quot;OSRM&quot;). &lt;br /&gt;&lt;i&gt;License&lt;/i&gt;: Open Source Routing Machine data can be used freely under the terms of the &lt;a href=&quot;http://wiki.openstreetmap.org/index.php/OpenStreetMap_License&quot;&gt;Creative Commons Attribution-ShareAlike 2.0 license&lt;/a&gt;.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="337"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="337"/>
         <source>&lt;p&gt;&lt;i&gt;MapQuest&lt;/i&gt;&lt;br /&gt;Some of the routes used in Marble via download are provided by &lt;a href=&quot;http://www.mapquest.com/&quot;&gt;MapQuest&lt;/a&gt; and their Open Data Map APIs and Web Services.&lt;br /&gt;Directions courtesy of MapQuest working on OpenStreetMap data that can be used freely under the terms of the &lt;a href=&quot;http://wiki.openstreetmap.org/index.php/OpenStreetMap_License&quot;&gt;Creative Commons Attribution-ShareAlike 2.0 license&lt;/a&gt;. Usage of the MapQuest routing service is subject to the &lt;a href=&quot;http://info.mapquest.com/terms-of-use/&quot;&gt;MapQuest terms of use&lt;/a&gt;.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="345"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="345"/>
         <source>&lt;b&gt;Cities and Locations&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Cidades e localizações&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Cidades e localizações&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="346"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="346"/>
         <source>&lt;p&gt;&lt;i&gt;World Gazetteer&lt;/i&gt;&lt;br /&gt;Stefan Helders &lt;a href=&quot;http://www.world-gazetteer.com&quot;&gt;http://www.world-gazetteer.com&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;i&gt;World Gazetteer&lt;/i&gt;&lt;br /&gt;Stefan Helders &lt;a href=&quot;http://www.world-gazetteer.com&quot;&gt;http://www.world-gazetteer.com&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;i&gt;World Gazetteer&lt;/i&gt;&lt;br /&gt;Stefan Helders &lt;a href=&quot;http://www.world-gazetteer.com&quot;&gt;http://www.world-gazetteer.com&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="348"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="348"/>
         <source>&lt;p&gt;&lt;i&gt;Geonames.org&lt;/i&gt;&lt;br /&gt;&lt;a href=&quot;http://www.geonames.org/&quot;&gt;http://www.geonames.org/&lt;/a&gt;&lt;i&gt;License&lt;/i&gt;: Geonames.org data can be used freely under the terms of the &lt;a href=&quot;http://creativecommons.org/licenses/by/3.0/&quot;&gt;Creative Commons Attribution 3.0 license&lt;/a&gt;.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="353"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="353"/>
         <source>&lt;p&gt;&lt;i&gt;Czech Statistical Office&lt;/i&gt;&lt;br /&gt;Public database &lt;a href=&quot;http://www.czso.cz/eng/redakce.nsf/i/home&quot;&gt;http://www.czso.cz&lt;/a&gt;&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="355"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="355"/>
         <source>&lt;b&gt;Flags&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Bandeiras&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Bandeiras&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="356"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="356"/>
         <source>&lt;p&gt;&lt;i&gt;Flags of the World&lt;/i&gt;&lt;br /&gt;The flags were taken from Wikipedia (&lt;a href=&quot;http://www.wikipedia.org&quot;&gt;http://www.wikipedia.org&lt;/a&gt;) which in turn took a subset from &lt;a href=&quot;http://www.openclipart.org&quot;&gt;http://www.openclipart.org&lt;/a&gt; and reworked them. All flags are under the public domain (see comments inside the svg files).&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="361"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="361"/>
         <source>&lt;b&gt;Stars&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Estrelas&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Estrelas&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleAboutDialog.cpp" line="362"/>
+        <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="362"/>
         <source>&lt;p&gt;&lt;i&gt;The Bright Star Catalogue&lt;/i&gt;&lt;br /&gt;5th Revised Ed. (Preliminary Version) Hoffleit D., Warren Jr W.H., Astronomical Data Center, NSSDC/ADC (1991)&lt;a href=&quot;http://adc.gsfc.nasa.gov/adc-cgi/cat.pl?/catalogs/5/5050&quot;&gt; http://adc.gsfc.nasa.gov&lt;/a&gt;&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="129"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="129"/>
         <source>m</source>
         <comment>means meter</comment>
-        <translation type="unfinished">m</translation>
+        <translation>m</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="131"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="131"/>
         <source>mm</source>
         <comment>means milimeters</comment>
-        <translation type="unfinished">mm</translation>
+        <translation>mm</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="133"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="133"/>
         <source>km</source>
         <comment>means kilometers</comment>
-        <translation type="unfinished">km</translation>
+        <translation>km</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="135"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="135"/>
         <source>cm</source>
         <comment>means centimeters</comment>
-        <translation type="unfinished">cm</translation>
+        <translation>cm</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="137"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="137"/>
         <source>ft</source>
         <comment>means feet</comment>
-        <translation type="unfinished">pés</translation>
+        <translation>pés</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="139"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="139"/>
         <source>in</source>
         <comment>means inches</comment>
-        <translation type="unfinished">pol</translation>
+        <translation>pol</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="141"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="141"/>
         <source>yd</source>
         <comment>means yards</comment>
-        <translation type="unfinished">jarda</translation>
+        <translation>jarda</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="143"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="143"/>
         <source>mi</source>
         <comment>means miles</comment>
-        <translation type="unfinished">mi</translation>
+        <translation>mi</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarbleLocale.cpp" line="145"/>
+        <location filename="../src/lib/marble/MarbleLocale.cpp" line="145"/>
         <source>nm</source>
         <comment>means nautical miles</comment>
-        <translation type="unfinished">nm</translation>
+        <translation>nm</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/MarblePluginSettingsWidget.cpp" line="64"/>
-        <source>&lt;br/&gt;(c) %1 The Marble Project&lt;br /&gt;&lt;br/&gt;&lt;a href=&quot;http://edu.kde.org/marble&quot;&gt;http://edu.kde.org/marble&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="259"/>
         <source>Mercury</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Mercúrio</translation>
+        <translation type="vanished">Mercúrio</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="263"/>
         <source>Venus</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Vênus</translation>
+        <translation type="vanished">Vênus</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="267"/>
+        <location filename="../src/lib/marble/PlanetFactory.cpp" line="66"/>
         <source>Earth</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Terra</translation>
+        <translation>Terra</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="271"/>
         <source>Mars</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Marte</translation>
+        <translation type="vanished">Marte</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="275"/>
         <source>Jupiter</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Júpiter</translation>
+        <translation type="vanished">Júpiter</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="279"/>
         <source>Saturn</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Saturno</translation>
+        <translation type="vanished">Saturno</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="283"/>
         <source>Uranus</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Urano</translation>
+        <translation type="vanished">Urano</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="287"/>
         <source>Neptune</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Netuno</translation>
+        <translation type="vanished">Netuno</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="292"/>
         <source>Pluto</source>
         <comment>the planet</comment>
-        <translation type="unfinished">Plutão</translation>
+        <translation type="vanished">Plutão</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="297"/>
         <source>Sun</source>
         <comment>the earth&apos;s star</comment>
-        <translation type="unfinished">Sol</translation>
+        <translation type="vanished">Sol</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="301"/>
         <source>Moon</source>
         <comment>the earth&apos;s moon</comment>
-        <translation type="unfinished">Lua</translation>
+        <translation type="vanished">Lua</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="305"/>
         <source>Sky</source>
-        <translation type="unfinished">Céu</translation>
+        <translation type="vanished">Céu</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PlanetFactory.cpp" line="310"/>
+        <location filename="../src/lib/marble/PlanetFactory.cpp" line="71"/>
         <source>Unknown Planet</source>
         <comment>a planet without data</comment>
-        <translation type="unfinished">Planeta desconhecido</translation>
+        <translation>Planeta desconhecido</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/PluginInterface.h" line="30"/>
+        <location filename="../src/lib/marble/PluginInterface.h" line="30"/>
         <source>Developer</source>
-        <translation type="unfinished">Desenvolvedor</translation>
+        <translation>Desenvolvedor</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/AzimuthalEquidistantProjection.cpp" line="61"/>
+        <location filename="../src/lib/marble/projections/AzimuthalEquidistantProjection.cpp" line="61"/>
         <source>Azimuthal Equidistant</source>
-        <translation type="unfinished">Azimutal equidistante</translation>
+        <translation>Azimutal equidistante</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/AzimuthalEquidistantProjection.cpp" line="66"/>
+        <location filename="../src/lib/marble/projections/AzimuthalEquidistantProjection.cpp" line="66"/>
         <source>&lt;p&gt;&lt;b&gt;Azimuthal Equidistant Projection&lt;/b&gt; (&quot;fish eye&quot;)&lt;/p&gt;&lt;p&gt;Applications: Display of seismic and radio data and for use in digital planetariums.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;Projeção azimutal equidistante&lt;/b&gt; (&quot;olho de peixe&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Exibição de dados sísmicos e de rádio, assim como para uso em planetários digitais.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Projeção azimutal equidistante&lt;/b&gt; (&quot;olho de peixe&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Exibição de dados sísmicos e de rádio, assim como para uso em planetários digitais.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/EquirectProjection.cpp" line="37"/>
+        <location filename="../src/lib/marble/projections/EquirectProjection.cpp" line="37"/>
         <source>Flat Map</source>
-        <translation type="unfinished">Mapa plano</translation>
+        <translation>Mapa plano</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/EquirectProjection.cpp" line="42"/>
+        <location filename="../src/lib/marble/projections/EquirectProjection.cpp" line="42"/>
         <source>&lt;p&gt;&lt;b&gt;Equirectangular Projection&lt;/b&gt; (&quot;Plate carrée&quot;)&lt;/p&gt;&lt;p&gt;Applications: De facto standard for global texture data sets for computer software.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;Projeção cilíndrica equidistante&lt;/b&gt; (&quot;Plate carrée&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Padrão de fato para os conjuntos de dados globais de texturas para software de computador.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Projeção cilíndrica equidistante&lt;/b&gt; (&quot;Plate carrée&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Padrão de fato para os conjuntos de dados globais de texturas para software de computador.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/GnomonicProjection.cpp" line="66"/>
+        <location filename="../src/lib/marble/projections/GnomonicProjection.cpp" line="66"/>
         <source>Gnomonic</source>
-        <translation type="unfinished">Gnomônico</translation>
+        <translation>Gnomônico</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/GnomonicProjection.cpp" line="71"/>
+        <location filename="../src/lib/marble/projections/GnomonicProjection.cpp" line="71"/>
         <source>&lt;p&gt;&lt;b&gt;Gnomonic Projection&lt;/b&gt; (&quot;rectilinear&quot;)&lt;/p&gt;&lt;p&gt;Applications: Used for displaying panorama photography. Also used for navigation, radio and seismic work.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;Projeção gnomônica&lt;/b&gt; (&quot;retilínea&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Usado para mostrar fotos panorâmicas. Também usado para navegação e trabalhos em rádio e sísmicos.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Projeção gnomônica&lt;/b&gt; (&quot;retilínea&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Usado para mostrar fotos panorâmicas. Também usado para navegação e trabalhos em rádio e sísmicos.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/LambertAzimuthalProjection.cpp" line="66"/>
+        <location filename="../src/lib/marble/projections/LambertAzimuthalProjection.cpp" line="66"/>
         <source>Lambert Azimuthal Equal-Area</source>
-        <translation type="unfinished">Azimutal de Lambert</translation>
+        <translation>Azimutal Equivalente de Lambert</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/LambertAzimuthalProjection.cpp" line="71"/>
+        <location filename="../src/lib/marble/projections/LambertAzimuthalProjection.cpp" line="71"/>
         <source>&lt;p&gt;&lt;b&gt;Lambert Azimuthal Equal-Area Projection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Applications: Used in structural geology to plot directional data.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;Projeção azimutal de Lambert&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Aplicações: Usado em geologia estrutural para desenhar dados de direção.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Projeção azimutal de Lambert&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Aplicações: Usado em geologia estrutural para desenhar dados de direção.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/MercatorProjection.cpp" line="41"/>
+        <location filename="../src/lib/marble/projections/MercatorProjection.cpp" line="41"/>
         <source>Mercator</source>
-        <translation type="unfinished">Mercator</translation>
+        <translation>Mercator</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/MercatorProjection.cpp" line="46"/>
+        <location filename="../src/lib/marble/projections/MercatorProjection.cpp" line="46"/>
         <source>&lt;p&gt;&lt;b&gt;Mercator Projection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Applications: popular standard map projection for navigation.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;Projeção de Mercator&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Aplicações: Projeção popular em mapas padrão para navegação.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Projeção de Mercator&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Aplicações: Projeção popular em mapas padrão para navegação.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/SphericalProjection.cpp" line="68"/>
+        <location filename="../src/lib/marble/projections/SphericalProjection.cpp" line="68"/>
         <source>Globe</source>
-        <translation type="unfinished">Globo</translation>
+        <translation>Globo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/SphericalProjection.cpp" line="73"/>
+        <location filename="../src/lib/marble/projections/SphericalProjection.cpp" line="73"/>
         <source>&lt;p&gt;&lt;b&gt;Orthographic Projection&lt;/b&gt; (&quot;orthogonal&quot;)&lt;/p&gt;&lt;p&gt;Applications: A perspective projection that is used to display the hemisphere of a globe as it appears from outer space.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;Projeção ortográfica&lt;/b&gt; (&quot;ortogonal&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Uma projeção em perspectiva que é usada para mostrar o hemisfério de um globo, como aparece se visto do espaço.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Projeção ortográfica&lt;/b&gt; (&quot;ortogonal&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Uma projeção em perspectiva que é usada para mostrar o hemisfério de um globo, como aparece se visto do espaço.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/StereographicProjection.cpp" line="66"/>
+        <location filename="../src/lib/marble/projections/StereographicProjection.cpp" line="66"/>
         <source>Stereographic</source>
-        <translation type="unfinished">Estereográfico</translation>
+        <translation>Estereográfico</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/StereographicProjection.cpp" line="71"/>
+        <location filename="../src/lib/marble/projections/StereographicProjection.cpp" line="71"/>
         <source>&lt;p&gt;&lt;b&gt;Stereographic Projection&lt;/b&gt; (&quot;orthogonal&quot;)&lt;/p&gt;&lt;p&gt;Applications: Used for planetary cartography, geology and panorama photography.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;Projeção estereográfica&lt;/b&gt; (&quot;ortogonal&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Usado para cartografia planetária, geologia e fotografia panorâmica.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Projeção estereográfica&lt;/b&gt; (&quot;ortogonal&quot;)&lt;/p&gt;&lt;p&gt;Aplicações: Usado para cartografia planetária, geologia e fotografia panorâmica.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/VerticalPerspectiveProjection.cpp" line="79"/>
+        <location filename="../src/lib/marble/projections/VerticalPerspectiveProjection.cpp" line="79"/>
         <source>Vertical Perspective Projection</source>
-        <translation type="unfinished">Projeção em perspectiva vertical</translation>
+        <translation>Projeção Perspectiva Vertical</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/projections/VerticalPerspectiveProjection.cpp" line="84"/>
+        <location filename="../src/lib/marble/projections/VerticalPerspectiveProjection.cpp" line="84"/>
         <source>&lt;p&gt;&lt;b&gt;Vertical Perspective Projection&lt;/b&gt; (&quot;orthogonal&quot;)&lt;/p&gt;&lt;p&gt; Shows the earth as it appears from a relatively short distance above the surface. Applications: Used for Virtual Globes.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;Projeção em perspectiva vertical&lt;/b&gt; (&quot;ortogonal&quot;)&lt;/p&gt;&lt;p&gt; Mostra a Terra como aparece acima da superfície, de uma distância relativamente curta. Aplicações: Usada para globos virtuais.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Projeção em perspectiva vertical&lt;/b&gt; (&quot;ortogonal&quot;)&lt;/p&gt;&lt;p&gt; Mostra a Terra como aparece acima da superfície, de uma distância relativamente curta. Aplicações: Usada para globos virtuais.&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/lib/marble/MarblePluginSettingsWidget.cpp" line="64"/>
+        <source>&lt;br/&gt;(c) %1 The Marble Project&lt;br /&gt;&lt;br/&gt;&lt;a href=&quot;http://edu.kde.org/marble&quot;&gt;http://edu.kde.org/marble&lt;/a&gt;</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>TileCreatorDialog</name>
     <message>
-        <location filename="src/lib/marble/TileCreatorDialog.ui" line="20"/>
+        <location filename="../src/lib/marble/TileCreatorDialog.ui" line="20"/>
         <source>Creating Map</source>
-        <translation type="unfinished">Criando mapa</translation>
+        <translation>Criando mapa</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TileCreatorDialog.ui" line="507"/>
+        <location filename="../src/lib/marble/TileCreatorDialog.ui" line="507"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;/head&gt;&lt;body style=&quot; white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Satellite View&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Earth as seen from Space. The map is based on NASA&apos;s beautiful &quot;Blue Marble Next Generation&quot; pictures. Credits: NASA&apos;s Earth Observatory&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;/head&gt;&lt;body style=&quot; white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Visão de satélite&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;A Terra como vista do espaço. O mapa é baseado nas belas imagens da NASA &quot;Nova geração do Blue&quot;. Créditos: Observatório Terrestre da NASA&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;/head&gt;&lt;body style=&quot; white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Visão de Satélite&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;A Terra vista do espaço. O mapa é baseado nas belas imagens &quot;Blue Marble Next Generation&quot; da NASA. Créditos: Observatório da Terra da NASA&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TileCreatorDialog.ui" line="517"/>
+        <location filename="../src/lib/marble/TileCreatorDialog.ui" line="517"/>
         <source>Marble needs to create this map. This only needs to be done once and may take a few seconds.</source>
-        <translation type="unfinished">O Marble precisa criar este mapa. Isto precisa ser feito apenas uma vez e pode levar alguns segundos.</translation>
+        <translation>O Marble precisa criar este mapa. Isso só precisa ser feito uma vez e pode levar alguns segundos.</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TileCreatorDialog.ui" line="555"/>
+        <location filename="../src/lib/marble/TileCreatorDialog.ui" line="555"/>
         <source>&amp;Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Cancelar</translation>
     </message>
 </context>
 <context>
     <name>TimeControlWidget</name>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="14"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="14"/>
         <source>Time Control</source>
-        <translation type="unfinished">Controle do tempo</translation>
+        <translation>Controle de Tempo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="20"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="20"/>
         <source>Time</source>
-        <translation type="unfinished">Tempo</translation>
+        <translation>Hora</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="26"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="26"/>
         <source>New Date Time      :</source>
-        <translation type="unfinished"></translation>
+        <translation>Nova Data e Hora      :</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="36"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="36"/>
         <source>Refresh Interval     :</source>
-        <translation type="unfinished"></translation>
+        <translation>Intervalo de Atualização     :</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="46"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="46"/>
         <source> seconds</source>
-        <translation type="unfinished">segundos</translation>
+        <translation> segundos</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="65"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="65"/>
         <source>Now</source>
-        <translation type="unfinished">Agora</translation>
+        <translation>Agora</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="123"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="123"/>
         <source>Current Date Time :</source>
-        <translation type="unfinished"></translation>
+        <translation>Data e Hora Atuais :</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="136"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="136"/>
         <source>Time Speed</source>
-        <translation type="unfinished">Velocidade do tempo</translation>
+        <translation>Velocidade do Tempo</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="198"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="198"/>
         <source>OK</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="205"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="205"/>
         <source>Apply</source>
-        <translation type="unfinished"></translation>
+        <translation>Aplicar</translation>
     </message>
     <message>
-        <location filename="src/lib/marble/TimeControlWidget.ui" line="215"/>
+        <location filename="../src/lib/marble/TimeControlWidget.ui" line="215"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
 </context>
 <context>
