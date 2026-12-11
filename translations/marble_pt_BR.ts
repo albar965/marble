@@ -37,64 +37,64 @@
     <message>
         <location filename="../src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="477"/>
         <source>W</source>
-        <translation type="unfinished">O</translation>
+        <translation>O</translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="477"/>
         <source>E</source>
-        <translation type="unfinished">L</translation>
+        <translation>L</translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="681"/>
         <source>N</source>
-        <translation type="unfinished">N</translation>
+        <translation>N</translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/GeoDataCoordinates.cpp" line="681"/>
         <source>S</source>
-        <translation type="unfinished">S</translation>
+        <translation>S</translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="51"/>
         <source>*</source>
         <comment>North direction terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="55"/>
         <source>*</source>
         <comment>East direction terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="59"/>
         <source>*</source>
         <comment>South direction terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="63"/>
         <source>*</source>
         <comment>West direction terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="97"/>
         <source>*</source>
         <comment>Degree symbol terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="101"/>
         <source>*</source>
         <comment>Minutes symbol terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/geodata/data/LonLatParser.cpp" line="105"/>
         <source>*</source>
         <comment>Seconds symbol terms, see http://techbase.kde.org/Projects/Marble/GeoDataCoordinatesTranslation</comment>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
 </context>
 <context>
@@ -176,37 +176,37 @@
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="14"/>
         <source>Help Label Configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>Configuração de Rótulo de Ajuda</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="20"/>
         <source>Label Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamanho do Rótulo</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="26"/>
         <source>&amp;Size:</source>
-        <translation type="unfinished">&amp;Tamanho:</translation>
+        <translation>&amp;Tamanho:</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="52"/>
         <source>x</source>
-        <translation type="unfinished">x</translation>
+        <translation>x</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="88"/>
         <source>Font Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamanho da Fonte</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="94"/>
         <source>&amp;Scale:</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Escala:</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItemConfigWidget.ui" line="104"/>
         <source> %</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
 </context>
 <context>
@@ -392,7 +392,7 @@
     <message>
         <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="134"/>
         <source>%1 - Coordinate Grid Configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 - Configuração da Grade de Coordenadas</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/graticule/GraticulePlugin.cpp" line="211"/>
@@ -473,22 +473,22 @@
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItem.cpp" line="74"/>
         <source>Label</source>
-        <translation type="unfinished">Rótulo</translation>
+        <translation>Rótulo</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItem.cpp" line="79"/>
         <source>&amp;Label</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Rótulo</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItem.cpp" line="94"/>
         <source>This is a float item that provides a label showing HTML text.</source>
-        <translation type="unfinished"></translation>
+        <translation>Este é um item flutuante que fornece um rótulo exibindo texto HTML.</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/label/LabelFloatItem.cpp" line="122"/>
         <source>%1 - Help Label Configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 - Configuração de Rótulo de Ajuda</translation>
     </message>
 </context>
 <context>
@@ -541,7 +541,7 @@
     <message>
         <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="43"/>
         <source>&amp;Minimize</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Minimizar</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/mapscale/MapScaleFloatItem.cpp" line="60"/>
@@ -692,7 +692,7 @@
     <message>
         <location filename="../src/plugins/render/overviewmap/OverviewMap.cpp" line="120"/>
         <source>%1 - Overview Map Configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 - Configuração do Mapa de Visão Geral</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/overviewmap/OverviewMap.cpp" line="373"/>
@@ -933,7 +933,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../src/lib/marble/MarbleNavigator.ui" line="157"/>
         <location filename="../src/lib/marble/MarbleNavigator.ui" line="215"/>
         <source>...</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleNavigator.ui" line="78"/>
@@ -1613,7 +1613,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="14"/>
         <source>Overview Map Configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>Configuração do Mapa de Visão Geral</translation>
     </message>
     <message>
         <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="20"/>
@@ -1638,7 +1638,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/plugins/render/overviewmap/OverviewMapConfigWidget.ui" line="106"/>
         <source>Position I&amp;ndicator</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Indicador de Posição</translation>
     </message>
     <message>
         <source>Position I&amp;ndicator:</source>
@@ -2198,7 +2198,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="293"/>
         <source>&lt;p&gt;&lt;i&gt;Shuttle Radar Topography Mission (SRTM30, 1 km / pixel )&lt;/i&gt;&lt;br /&gt;NASA Jet Propulsion Laboratory &lt;a href=&quot;http://www2.jpl.nasa.gov/srtm/&quot;&gt;http://www2.jpl.nasa.gov/srtm/&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="296"/>
@@ -2208,7 +2208,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="298"/>
         <source>&lt;p&gt;&lt;i&gt;Temperature and Precipitation Maps (July and December)&lt;/i&gt;&lt;br /&gt;A combination of two datasets:&lt;ul&gt;&lt;li&gt;Legates, D.R. and Willmott, C.J. 1989. Average Monthly Surface Air Temperature and Precipitation. Digital Raster Data on a .5 degree Geographic (lat/long) 361x721 grid (centroid-registered on .5 degree meridians). Boulder CO: National Center for Atmospheric Research. &lt;a href=&quot;http://www.ngdc.noaa.gov/ecosys/cdroms/ged_iia/datasets/a04/lw.htm&quot;&gt;http://www.ngdc.noaa.gov/ecosys/cdroms/ged_iia/datasets/a04/lw.htm&lt;/a&gt;&lt;/li&gt;&lt;li&gt;CRU CL 2.0: New, M., Lister, D., Hulme, M. and Makin, I., 2002: A high-resolution data set of surface climate over global land areas. Climate Research 21.&lt;a href=&quot;http://www.cru.uea.ac.uk/cru/data/hrg&quot;&gt;http://www.cru.uea.ac.uk/cru/data/hrg&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="310"/>
@@ -2218,32 +2218,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="311"/>
         <source>&lt;p&gt;&lt;i&gt;OpenStreetMap&lt;/i&gt;&lt;br /&gt;The street maps used in Marble via download are provided by the &lt;a href=&quot;http://www.openstreetmap.org&quot;&gt;OpenStreetMap&lt;/a&gt; Project (&quot;OSM&quot;). OSM is an open community which creates free editable maps.&lt;br /&gt;&lt;i&gt;License&lt;/i&gt;: OpenStreetMap data can be used freely under the terms of the &lt;a href=&quot;http://wiki.openstreetmap.org/index.php/OpenStreetMap_License&quot;&gt;Creative Commons Attribution-ShareAlike 2.0 license&lt;/a&gt;.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="318"/>
         <source>&lt;p&gt;&lt;i&gt;Icons&lt;/i&gt;&lt;br /&gt;Some icons are taken from &lt;a href=&quot;http://www.sjjb.co.uk/mapicons&quot;&gt;SJJB Management&lt;/a&gt; and &lt;a href=&quot;http://thenounproject.com&quot;&gt;NounProject&lt;/a&gt;. These icons can be used freely under the terms of the &lt;a href=&quot;http://creativecommons.org/publicdomain/zero/1.0/&quot;&gt;CC0 1.0 Universal&lt;/a&gt; license.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="322"/>
         <source>&lt;p&gt;Some icons are taken from &lt;a href=&quot;http://fortawesome.github.com/Font-Awesome&quot;&gt;Font Awesome&lt;/a&gt;. These icons can be used freely under the terms of the &lt;a href=&quot;http://creativecommons.org/licenses/by/3.0/&quot;&gt;CC BY 3.0&lt;/a&gt; license.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="325"/>
         <source>&lt;p&gt;&lt;i&gt;OpenRouteService&lt;/i&gt;&lt;br /&gt;Some of the routes used in Marble via download are provided by the &lt;a href=&quot;http://www.openrouteservice.org&quot;&gt;OpenRouteService&lt;/a&gt; Project (&quot;ORS&quot;). &lt;br /&gt;&lt;i&gt;License&lt;/i&gt;: OpenRouteService data can be used freely under the terms of the &lt;a href=&quot;http://wiki.openstreetmap.org/index.php/OpenStreetMap_License&quot;&gt;Creative Commons Attribution-ShareAlike 2.0 license&lt;/a&gt;.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="331"/>
         <source>&lt;p&gt;&lt;i&gt;Open Source Routing Machine&lt;/i&gt;&lt;br /&gt;Some of the routes used in Marble via download are provided by the &lt;a href=&quot;http://project-osrm.org&quot;&gt;Open Source Routing Machine&lt;/a&gt; Project (&quot;OSRM&quot;). &lt;br /&gt;&lt;i&gt;License&lt;/i&gt;: Open Source Routing Machine data can be used freely under the terms of the &lt;a href=&quot;http://wiki.openstreetmap.org/index.php/OpenStreetMap_License&quot;&gt;Creative Commons Attribution-ShareAlike 2.0 license&lt;/a&gt;.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="337"/>
         <source>&lt;p&gt;&lt;i&gt;MapQuest&lt;/i&gt;&lt;br /&gt;Some of the routes used in Marble via download are provided by &lt;a href=&quot;http://www.mapquest.com/&quot;&gt;MapQuest&lt;/a&gt; and their Open Data Map APIs and Web Services.&lt;br /&gt;Directions courtesy of MapQuest working on OpenStreetMap data that can be used freely under the terms of the &lt;a href=&quot;http://wiki.openstreetmap.org/index.php/OpenStreetMap_License&quot;&gt;Creative Commons Attribution-ShareAlike 2.0 license&lt;/a&gt;. Usage of the MapQuest routing service is subject to the &lt;a href=&quot;http://info.mapquest.com/terms-of-use/&quot;&gt;MapQuest terms of use&lt;/a&gt;.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="345"/>
@@ -2258,12 +2258,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="348"/>
         <source>&lt;p&gt;&lt;i&gt;Geonames.org&lt;/i&gt;&lt;br /&gt;&lt;a href=&quot;http://www.geonames.org/&quot;&gt;http://www.geonames.org/&lt;/a&gt;&lt;i&gt;License&lt;/i&gt;: Geonames.org data can be used freely under the terms of the &lt;a href=&quot;http://creativecommons.org/licenses/by/3.0/&quot;&gt;Creative Commons Attribution 3.0 license&lt;/a&gt;.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="353"/>
         <source>&lt;p&gt;&lt;i&gt;Czech Statistical Office&lt;/i&gt;&lt;br /&gt;Public database &lt;a href=&quot;http://www.czso.cz/eng/redakce.nsf/i/home&quot;&gt;http://www.czso.cz&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="355"/>
@@ -2273,7 +2273,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="356"/>
         <source>&lt;p&gt;&lt;i&gt;Flags of the World&lt;/i&gt;&lt;br /&gt;The flags were taken from Wikipedia (&lt;a href=&quot;http://www.wikipedia.org&quot;&gt;http://www.wikipedia.org&lt;/a&gt;) which in turn took a subset from &lt;a href=&quot;http://www.openclipart.org&quot;&gt;http://www.openclipart.org&lt;/a&gt; and reworked them. All flags are under the public domain (see comments inside the svg files).&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="361"/>
@@ -2283,7 +2283,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/lib/marble/MarbleAboutDialog.cpp" line="362"/>
         <source>&lt;p&gt;&lt;i&gt;The Bright Star Catalogue&lt;/i&gt;&lt;br /&gt;5th Revised Ed. (Preliminary Version) Hoffleit D., Warren Jr W.H., Astronomical Data Center, NSSDC/ADC (1991)&lt;a href=&quot;http://adc.gsfc.nasa.gov/adc-cgi/cat.pl?/catalogs/5/5050&quot;&gt; http://adc.gsfc.nasa.gov&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/MarbleLocale.cpp" line="129"/>
@@ -2493,7 +2493,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/lib/marble/MarblePluginSettingsWidget.cpp" line="64"/>
         <source>&lt;br/&gt;(c) %1 The Marble Project&lt;br /&gt;&lt;br/&gt;&lt;a href=&quot;http://edu.kde.org/marble&quot;&gt;http://edu.kde.org/marble&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
 </context>
 <context>
@@ -2564,7 +2564,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/lib/marble/TimeControlWidget.ui" line="198"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/lib/marble/TimeControlWidget.ui" line="205"/>
